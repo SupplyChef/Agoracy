@@ -9,7 +9,7 @@ updated: 2026-12-02
 
 # Post 6 of 12: Public schools' money per student, and the property tax backstop
 
-Draft 8, 2 Dec 2026. Adds what happens if property values fall, who pays, and why it matters whether the money is local or state, at RJ's request; verified and simplified. Parts: the post text, the first comment (sources), the fact-check table, the notes (details kept out of the main text), and the editor's notes. Image: [image.png](image.png).
+Draft 9, 2 Dec 2026. RJ's edits to draft 8: a clearer sentence on the tax rate, and the paragraph on where the money comes from drawn out. Parts: the post text, the first comment (sources), the fact-check table, the notes (details kept out of the main text), and the editor's notes. Image: [image.png](image.png).
 
 ---
 
@@ -27,19 +27,27 @@ The shift comes from how the formula works. Each year, lawmakers set the formula
 
 Over the past five years, that state part has grown, but scholarships took nearly all of the growth. From 2019-20 to 2024-25, the state added $3.1 billion to the formula, and scholarships took $2.8 billion of it, according to the Department of Education. State money left for public schools barely moved.
 
-Property taxes filled the gap. Florida's property values rose by about two-thirds over those years. Lawmakers cut the rate for the required school tax by about a fifth, less than values rose, so the same taxes brought in much more. That is how property owners came to pay more than half.
+Property taxes filled the gap. Lawmakers lowered the rate for the required school tax by about a fifth. But property values rose by about two-thirds, so the tax brought in about a third more money. That is how property owners came to pay more than half.
 
 It has not been enough to keep pace with prices. After inflation, money per public school student is about 5 percent lower than in 2019-20, by our calculation from state and federal data. Money per student hit its low in 2022-23, when inflation was high and before vouchers were open to every child, and has risen a little since as property taxes grew.
 
 The arrangement depends on property values, and they have fallen before. After the 2008 recession, the value of property taxed for schools fell by about a quarter from 2007-08 to 2011-12, according to the Department of Education. Lawmakers raised the school tax rate, but it still brought in about $1 billion less. State money for schools fell by about $1 billion too.
 
-If values fell again, lawmakers would have to choose who pays. Property owners could pay a higher rate. The state could add money. Or schools could get less per student. Less per student would also mean smaller scholarships, because each general scholarship is worth what the district gets per student. One rule is already set: if the state's school money runs short during a year, scholarships are paid in full and districts are cut, as the last post described. Charter schools are public schools in Florida, so they are cut too.
+If values fell again, lawmakers would have to choose who pays. Property owners could pay a higher rate. The state could add money. Or schools could get less per student. Less per student would also mean smaller scholarships, because each general scholarship is worth what the district gets per student. One rule is already set: if the state's school money runs short during a year, scholarships are paid in full and districts are cut, as post 5 showed. Charter schools are public schools in Florida, so they are cut too.
 
-It also matters where the money comes from. State lawmakers set the required school tax, but it shows up on local tax bills. And the formula gives more state money to districts whose property is worth less, so a district hit harder by falling values gets more help, as long as lawmakers fund the formula. School taxes that local voters approve on their own get no such help.
+Where the money comes from matters in four ways.
+
+First, who decides. Lawmakers in Tallahassee set the required school tax. But property owners see it on their yearly tax notice, listed as "Public Schools: By State Law." When the state leans more on that tax, owners pay more because of a decision made in the capital.
+
+Second, what happens when values fall. The state's part is whatever property taxes do not cover. If property taxes bring in less, keeping schools whole takes more state money, from the same part of the formula that pays for scholarships.
+
+Third, rich and poor districts. Every district pays the same required rate. A district with valuable property raises more and gets less from the state; a district with little gets more. So a district hit harder by falling values gets more state help, as long as lawmakers fund the formula.
+
+Fourth, local extras. A district's voters can approve an extra school tax for up to four years. It lets a community spend more on its schools. But it stays outside the formula, so it raises more where property is worth more and gets no state help when values fall.
 
 This year, property taxes became a political fight. Gov. Ron DeSantis pushed a constitutional amendment to cut homeowners' property taxes. Lawmakers took school taxes out of it before it went to voters, who approved it on Nov. 3. School property taxes are not directly affected.
 
-The people who write the budget and those who teach under it describe the result differently. Sen. Danny Burgess, a Zephyrhills Republican who leads the Senate's school budget committee, said in May that the new budget "increases per student funding by $150." That is an increase of less than 2 percent, before inflation. Andrew Spar, who heads the state teachers union, said in 2025: "Draining dollars out of public schools leaves our public schools short on the ability to really meet the needs of every child."
+Sen. Danny Burgess, a Zephyrhills Republican who leads the Senate's school budget committee, said in May that the new budget "increases per student funding by $150." That is an increase of less than 2 percent, before inflation. Andrew Spar, who heads the state teachers union, said in 2025: "Draining dollars out of public schools leaves our public schools short on the ability to really meet the needs of every child."
 
 In 2024-25, property owners paid $13.0 billion of public schools' formula money, more than the state did. The next post asks what this means for a school district, and whether it can cut costs when students leave.
 
@@ -65,6 +73,7 @@ Sources for this post:
 12. 2011-12 school taxable value, required tax rate and amount, and state funding: Florida Department of Education, 2011-12 FEFP Final Calculation, Nov. 8, 2012 (https://cdn.fldoe.org/core/fileparse.php/7507/urlt/0076996-11-12-final.pdf). 2007-08: FEFP Final Calculation (https://www.fldoe.org/file/7507/0077043-07-08fefp-finalcalc-1.pdf).
 13. Scholarship amounts: Section 1002.394(12)(a), Florida Statutes. https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.394.html
 14. A school board must levy the required tax to get state money; voter-approved school taxes are outside the formula: Section 1011.71(1) and (9), Florida Statutes. https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.71.html
+15. The yearly notice of proposed property taxes lists the required school tax as "By State Law": Section 200.069(3) and (4)(a), Florida Statutes. https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0200/Sections/0200.069.html
 
 ---
 
@@ -117,6 +126,13 @@ Method for every per-student figure: (Total State Funding less the scholarship a
 | State's part per student about a sixth lower | 5,246 to 4,340: down 17.3 percent |
 | Lawmakers cut the rate for the required school tax by about a fifth (draft 6 wording) | Required local effort 3.888 mills (2019-20) to 3.087 mills (2024-25): down 20.6 percent. The districts' discretionary 0.748 mills is not part of the required tax, so the post names the required tax |
 | Hit its low in 2022-23; risen a little since as property taxes grew (draft 6 wording) | Table above: 9,315 (2019-20), 8,584 (2022-23), 8,881 (2024-25). Down 731 to 2022-23, more than the whole five-year drop of 434; up 297 since, with local per student up 493 and state per student down 196 |
+| Rate down about a fifth; values up about two-thirds; the tax brought in about a third more (draft 9) | Required local effort 3.888 mills (2019-20) to 3.087 (2024-25), down 20.6 percent; school taxable value up 67.5 percent; required local effort $7,856,925,320 to $10,377,115,280, up 32.1 percent (Final Calculations; post 6 table) |
+| Property owners see it on their yearly tax notice as "Public Schools: By State Law" | s. 200.069(3) (2026): the notice lists "the school district levy required pursuant to s. 1011.60(6); other operating school levies." (4)(a): "The entry in the first column for the levy required pursuant to s. 1011.60(6) shall be "By State Law."" "The entry for other operating school district levies shall be "By Local Board."" Both preceded by "Public Schools:". The notice is the notice of proposed property taxes (TRIM notice), sent each year before the tax bill |
+| When the state leans more on that tax, owners pay more because of a decision made in the capital | Follows from s. 1011.62(4) (the Legislature prescribes the required local effort) and s. 1011.71(1) (a board must levy it to receive state funds). Our plain summary |
+| The state's part is whatever property taxes do not cover; more state money would come from the same part of the formula that pays for scholarships | Final Calculations: state share = formula total less required local effort and discretionary local funds; "Adjustment for Family Empowerment Scholarships" is deducted from Total State Funding (post 6 table) |
+| Every district pays the same required rate; a district with valuable property raises more and gets less from the state | s. 1011.62(4)(a)1.a: one millage computed on "96 percent of the estimated state total taxable value for school purposes"; each district's state share is its total less its required local effort. Exceptions: the 85/90 percent cap (s. 1011.62(4)(a)1.b) lowers the rate for a few high-value districts, and an equalization factor adjusts for assessment levels (s. 1011.62(4)(b)) |
+| Voters can approve an extra school tax for up to four years; outside the formula | s. 1011.71(9): "for a maximum of 4 years"; proceeds "do not become a part of the calculation of the Florida Education Finance Program total potential funds" |
+| It raises more where property is worth more; no state help when values fall | Arithmetic: a mill raises $1 per $1,000 of taxable value, so the same rate raises more per student where value per student is higher. No state make-up: follows from its being outside the formula (s. 1011.71(9)) |
 | Values fell about a quarter, 2007-08 to 2011-12, according to the Department of Education (draft 8) | 2007-08 FEFP Final Calculation (Dec. 12, 2008), state-wide summary: "School Taxable Value: 1,822,713,880,796." 2011-12 Final Calculation (Nov. 8, 2012), p. 2: "School Taxable Value: 1,385,846,696,347." Down $436.9B, 24.0 percent. Both read for this draft |
 | After the 2008 recession | School taxable value by year (EDR, Ad Valorem Estimating Conference, March 7, 2011, July 1 certified, $ millions): 2008 1,818,991.3; 2009 1,622,946.1 (down 10.8 percent); 2010 1,445,620.5 (down 10.9 percent). Percentages checked by our arithmetic |
 | Lawmakers raised the school tax rate, but it still brought in about $1B less | Required local effort millage 4.843 (2007-08 Final Calculation) to 5.446 (2011-12 Final Calculation), up 12.4 percent. "Total Required Local Effort": $7,902,582,747 to $6,937,607,602, down $965.0M (12.2 percent). Both read for this draft. "The school tax" here is the required tax, the one lawmakers set |
@@ -155,6 +171,14 @@ Method for every per-student figure: (Total State Funding less the scholarship a
 ---
 
 ## Editor's notes
+
+**Draft 9 (2 Dec 2026, RJ's edits):**
+- RJ: the tax-rate sentence was "quite confusing." Now three short sentences: the rate fell about a fifth; values rose about two-thirds; so the tax brought in about a third more money (32.1 percent, fact-check table). The "about a third" figure is new.
+- RJ: the "where the money comes from" paragraph had "more useful meaning in there than we express." Now four short paragraphs: who decides (state lawmakers, though the tax notice lists it as "Public Schools: By State Law," s. 200.069); what happens when values fall (the state's part covers the rest, from the same part that pays scholarships); rich and poor districts (one rate, so the state's part evens out property wealth); local extras (voter-approved taxes let a community spend more but are not evened out and get no state help).
+- Even-handed: the local-extras paragraph gives the benefit (a community can choose to spend more) and the cost (it favors high-value districts).
+- Cut to make room: "The people who write the budget and those who teach under it describe the result differently." The Burgess and Spar sentences stand on their own.
+- New source 15 (s. 200.069), read 2 Dec.
+- About 820 words of post text, slightly above the 800-word guide. If it needs to come down, the next cut would be the sentence on Tax Credit scholarships, or the charter sentence.
 
 **Draft 8 (2 Dec 2026, RJ: "Verify. Also keep things as simple as possible."):**
 - Verified the open items. The 2007-08 Final Calculation (Dec. 12, 2008) was read: school taxable value $1,822,713,880,796, required rate 4.843 mills, required tax $7,902,582,747, Total State Funding $9,709,211,881, unweighted FTE 2,631,277.10. All match what draft 7 used from the school boards association's compilation. The fall in values is now measured with the department's own figures for both years (24.0 percent; draft 7 used the economists' July 2007 figure, 24.1 percent). The 2009 and 2010 falls were checked by arithmetic from the economists' table.
