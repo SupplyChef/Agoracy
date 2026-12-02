@@ -9,7 +9,7 @@ updated: 2026-12-02
 
 # Post 6 of 12: Public schools' money per student, and the property tax backstop
 
-Draft 10, 2 Dec 2026. The section on falling values and where the money comes from is rebuilt around real examples (Lee, Collier and Holmes, Sarasota and Hernando), in flowing prose, at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes (details kept out of the main text), and the editor's notes. Image: [image.png](image.png).
+Draft 11, 2 Dec 2026. Rewritten for a casual reader at RJ's request: terms defined once, fewer numbers per sentence, shorter. Parts: the post text, the first comment (sources), the fact-check table, the notes (details kept out of the main text), and the editor's notes. Image: [image.png](image.png).
 
 ---
 
@@ -19,29 +19,31 @@ Florida vouchers, 6 of 12
 
 Florida's Public Schools Now Lean on Rising Property Values
 
-Property taxes now pay more than half of what Florida's public schools get through the state's school funding formula. That works as long as property values keep rising.
+Property taxes now pay more than half of the main funding for Florida's public schools. That works as long as property values keep rising.
 
-In 2024-25, Florida's public schools received $13.0 billion from local property taxes through the state's school funding formula and $12.4 billion in state money, according to the Department of Education. That was about $8,900 per student, by our calculation, and property taxes paid 51 percent of it. Five years earlier, in 2019-20, the state had paid about 56 percent.
+Each year, Florida lawmakers set how much money each school district gets per student, through a state funding formula. Part of that money comes from a school property tax that every county must charge, at a rate the state sets. The state pays the rest. Family Empowerment scholarships, Florida's main voucher, also come out of the state's part, as the last post described. Tax Credit scholarships are paid separately, through tax credits.
 
-The shift comes from how the formula works. Each year, lawmakers set the formula's total and how much property taxes must raise. The state pays the rest. As the last post described, Family Empowerment scholarships come out of the state's part. Tax Credit scholarships are paid outside the formula, through tax credits.
+In 2024-25, public schools got $13.0 billion through the formula from property taxes and $12.4 billion from the state, according to the Department of Education. Property taxes paid 51 percent. Five years earlier, the state had paid 56 percent.
 
-Over the past five years, that state part has grown, but scholarships took nearly all of the growth. From 2019-20 to 2024-25, the state added $3.1 billion to the formula, and scholarships took $2.8 billion of it, according to the Department of Education. State money left for public schools barely moved.
+The reason is where new state money went. From 2019-20 to 2024-25, the state added $3.1 billion to the formula, and scholarships took $2.8 billion of it, according to the department. State money left for public schools barely moved.
 
-Property taxes filled the gap. Lawmakers lowered the rate for the required school tax by about a fifth. But property values rose by about two-thirds, so the tax brought in about a third more money. That is how property owners came to pay more than half.
+Property taxes filled the gap. Lawmakers lowered the state-set school tax rate by about a fifth. But property values rose by about two-thirds, so the tax brought in about a third more money.
 
-It has not been enough to keep pace with prices. After inflation, money per public school student is about 5 percent lower than in 2019-20, by our calculation from state and federal data. Money per student hit its low in 2022-23, when inflation was high and before vouchers were open to every child, and has risen a little since as property taxes grew.
+Even so, schools have not kept up with prices. After inflation, public schools get about 5 percent less per student than in 2019-20, by our calculation from state and federal data. The low point was 2022-23, when inflation was high and before vouchers were open to every child. Money per student has risen a little since.
 
-The arrangement depends on property values, and they have fallen before. Lee County, around Fort Myers, shows what happens. After the 2008 recession, its required school tax raised $92 million less in 2011-12 than in 2007-08, according to the Department of Education. The state's share of Lee's formula money rose from $18 million to $93 million, filling most of the hole. Even so, Lee ended up with 4 percent less formula money for 5 percent more students. Statewide, school property values fell about a quarter, and state school money fell about $1 billion.
+This arrangement depends on property values, and they have fallen before. After the 2008 recession, Lee County, around Fort Myers, collected $92 million less from the state-set school tax in 2011-12 than in 2007-08, according to the department. The state made up about four-fifths of the loss. Even so, Lee's schools had about 8 percent less formula money per student, before inflation. Statewide, school property values fell about a quarter, and state school money fell too.
 
-If values fell again, lawmakers in Tallahassee would decide who pays, as they do each year. For 2025-26 they kept the required school tax rate about where it had been. Because values rose, owners paid $532 million more, on local tax notices that list the tax as "Public Schools: By State Law." In a downturn, lawmakers could raise that rate, add state money, or let money per student fall. Any extra state money would come from the same part of the formula that pays for scholarships. And less money per student would also mean smaller scholarships, because each general scholarship is worth what the district gets per student. One rule is already set: if the state's school money runs short during a year, scholarships are paid in full and districts are cut, as post 5 showed. Charter schools are public schools in Florida, so they are cut too.
+Lawmakers decide every year how much property owners pay. For 2025-26, they kept the tax rate about the same. Because values rose, owners paid $532 million more. Owners see the tax on their local notices, labeled "Public Schools: By State Law."
 
-The formula also evens out differences between districts. In 2024-25, Collier County, around Naples, paid about nine-tenths of its main formula money from its own required tax. Holmes County, in the rural Panhandle, paid less than a tenth; the state paid the rest. Collier still got more per student, about $10,900 to Holmes's $9,300, partly because the formula pays more where wages are higher.
+If values fell again, lawmakers could raise the rate, add state money or let money per student fall. Added state money would come from the same pot that pays for scholarships. Less money per student would shrink scholarships too, because each general scholarship is worth what the district gets per student. One rule is already set: if state school money runs short during a year, scholarships are paid in full and districts are cut, as post 5 showed. Charter schools are public schools in Florida, so they are cut too.
 
-Taxes that local voters approve work differently. Sarasota County voters first approved an extra school tax of $1 per $1,000 of property value in 2002 and have renewed it ever since. In 2023-24 it raised about $104 million for teacher pay, arts and a longer school day. Hernando County, north of Tampa, levies the same rate and raised about $17 million in 2023. That is roughly $2,150 per student in Sarasota and $660 in Hernando, by our arithmetic, because Hernando's property is worth less per student. Such taxes let a community choose to spend more. But the state does not even them out, and they shrink when local values fall.
+The state's part also evens out rich and poor districts. In Collier County, around Naples, the school tax covered about nine-tenths of the schools' formula money in 2024-25. In rural Holmes County, in the Panhandle, it covered less than a tenth, and the state paid the rest. Collier still got more per student, about $10,900 to Holmes's $9,300, partly because the formula pays more where wages are higher.
 
-This year, property taxes became a political fight. Gov. Ron DeSantis pushed a constitutional amendment to cut homeowners' property taxes. Lawmakers took school taxes out of it before it went to voters, who approved it on Nov. 3. School property taxes are not directly affected.
+Taxes that local voters approve on their own are different. Sarasota County voters first approved an extra school tax in 2002 and have renewed it ever since. In 2023-24 it raised about $104 million for teacher pay, arts and a longer school day. Hernando County, north of Tampa, charges the same rate but has less property value per student. Per student, Sarasota's tax raises roughly $2,150 and Hernando's about $660, by our arithmetic. Such taxes let a community choose to spend more. But the state does not even them out, and they shrink when local values fall.
 
-Sen. Danny Burgess, a Zephyrhills Republican who leads the Senate's school budget committee, said in May that the new budget "increases per student funding by $150." That is an increase of less than 2 percent, before inflation. Andrew Spar, who heads the state teachers union, said in 2025: "Draining dollars out of public schools leaves our public schools short on the ability to really meet the needs of every child."
+This year, property taxes became a political fight. Gov. Ron DeSantis pushed a constitutional amendment to cut homeowners' property taxes. Lawmakers took school taxes out of it, and voters approved it on Nov. 3. School property taxes are not directly affected.
+
+Sen. Danny Burgess, a Zephyrhills Republican who leads the Senate's school budget committee, said in May that the new budget "increases per student funding by $150." That is less than 2 percent, before inflation. Andrew Spar, who heads the state teachers union, said in 2025: "Draining dollars out of public schools leaves our public schools short on the ability to really meet the needs of every child."
 
 In 2024-25, property owners paid $13.0 billion of public schools' formula money, more than the state did. The next post asks what this means for a school district, and whether it can cut costs when students leave.
 
@@ -122,6 +124,10 @@ Method for every per-student figure: (Total State Funding less the scholarship a
 | State's part per student about a sixth lower | 5,246 to 4,340: down 17.3 percent |
 | Lawmakers cut the rate for the required school tax by about a fifth (draft 6 wording) | Required local effort 3.888 mills (2019-20) to 3.087 mills (2024-25): down 20.6 percent. The districts' discretionary 0.748 mills is not part of the required tax, so the post names the required tax |
 | Hit its low in 2022-23; risen a little since as property taxes grew (draft 6 wording) | Table above: 9,315 (2019-20), 8,584 (2022-23), 8,881 (2024-25). Down 731 to 2022-23, more than the whole five-year drop of 434; up 297 since, with local per student up 493 and state per student down 196 |
+| Draft 11: Lee, "the state made up about four-fifths of the loss" | State share up $75,189,845 against a required-tax drop of $92,117,604 (rows below): 81.6 percent |
+| Draft 11: Lee's schools had about 8 percent less formula money per student, before inflation | Gross State and Local FEFP per unweighted FTE: $417,653,802 / 79,094.60 = $5,280 (2007-08); $400,726,043 / 82,720.40 = $4,844 (2011-12). Down 8.3 percent, nominal. Main formula amount, before categorical programs |
+| Draft 11: "Property taxes now pay more than half of the main funding" | "Main funding" = state and local money through the FEFP (formula), excluding federal and building money (method note above the first table). 51.1 percent local in 2024-25 |
+| Draft 11: "a school property tax that every county must charge, at a rate the state sets" | The required local effort: s. 1011.62(4) (Legislature prescribes the amount; commissioner certifies each district's rate) and s. 1011.71(1) (a board levies it to receive state funds). "Every county": each county is one school district in Florida. The state sets the amount and the statewide rate; a few districts' rates are adjusted (85/90 percent cap, equalization factor) |
 | Lee: required tax raised $92M less in 2011-12 than 2007-08 (draft 10) | Required Local Effort Taxes, Lee: $399,746,763 (2007-08 Final Calculation, Detail 2, p. 4) and $307,629,159 (2011-12 Final Calculation, Detail 3, p. 7). Down $92,117,604 (23.0 percent) |
 | Lee: state's share rose from $18M to $93M | Gross State FEFP = Gross State and Local FEFP less Required Local Effort. 2007-08: $417,653,802 - $399,746,763 = $17,907,039 (printed as "Gross State FEFP"). 2011-12: $400,726,043 - $307,629,159 = $93,096,884 (our subtraction; printed Net State FEFP after adjustments $92,138,541). "Filling most of the hole": up $75.2M of the $92.1M drop (82 percent) |
 | Lee: 4 percent less formula money for 5 percent more students | Gross State and Local FEFP $417,653,802 to $400,726,043, down 4.1 percent. Unweighted FTE 79,094.60 to 82,720.40, up 4.6 percent. Per student down 8.3 percent, nominal. These are the main formula amounts, before categorical programs |
@@ -183,6 +189,14 @@ Method for every per-student figure: (Total State Funding less the scholarship a
 ---
 
 ## Editor's notes
+
+**Draft 11 (2 Dec 2026, RJ: the Lee sentence "who can understand? Make sure the whole post is accessible to a casual reader"):**
+- Lee rewritten as three plain sentences: what the county lost ($92 million less from the tax), what the state made up (about four-fifths), and the result per student (about 8 percent less, before inflation). Dropped "$18 million to $93 million" and "5 percent more students."
+- Whole post reread for a reader with no school-finance background. The formula and the state-set school tax are defined once, in the third paragraph, and named the same way after that ("the state-set school tax", "formula money"). No mills, millage, levy, "required local effort" or FEFP in the text.
+- At most two numbers per sentence. Dropped the dollar figure for Hernando's tax and the vote share; kept one per-student comparison.
+- The 2025-26 example is now its own short paragraph (who decides), before the paragraph on what lawmakers could do if values fell.
+- Same facts and sources as draft 10; no new claims except the two Lee re-expressions (four-fifths, 8 percent), checked in the fact-check table.
+- About 800 words of post text, down from about 880.
 
 **Draft 10 (2 Dec 2026, RJ: "Better but the style is not great. Also, do we have actual examples of the 4 type of issues that we list?"):**
 - Examples for each of the four issues:
