@@ -9,7 +9,7 @@ updated: 2026-12-02
 
 # Post 6 of 12: Public schools' money per student, and the property tax backstop
 
-Draft 6, 2 Dec 2026. Final review before check-in; organized around how the money works today, in connected prose, at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes (details kept out of the main text), and the editor's notes. Image: [image.png](image.png).
+Draft 8, 2 Dec 2026. Adds what happens if property values fall, who pays, and why it matters whether the money is local or state, at RJ's request; verified and simplified. Parts: the post text, the first comment (sources), the fact-check table, the notes (details kept out of the main text), and the editor's notes. Image: [image.png](image.png).
 
 ---
 
@@ -29,9 +29,13 @@ Over the past five years, that state part has grown, but scholarships took nearl
 
 Property taxes filled the gap. Florida's property values rose by about two-thirds over those years. Lawmakers cut the rate for the required school tax by about a fifth, less than values rose, so the same taxes brought in much more. That is how property owners came to pay more than half.
 
-It has not been enough to keep pace with prices. After inflation, money per public school student is about 5 percent lower than in 2019-20, by our calculation from state and federal data. Money per student hit its low in 2022-23, when inflation was high and before vouchers were open to every child, and has risen a little since as property taxes grew. The number of public school students has stayed about the same.
+It has not been enough to keep pace with prices. After inflation, money per public school student is about 5 percent lower than in 2019-20, by our calculation from state and federal data. Money per student hit its low in 2022-23, when inflation was high and before vouchers were open to every child, and has risen a little since as property taxes grew.
 
-The arrangement depends on property values. If they stop rising, lawmakers must add state money or let money per student fall. And when the state's school money runs short during a year, the law pays scholarships in full and cuts districts, as the last post described. Charter schools are public schools in Florida, so they are cut along with their districts.
+The arrangement depends on property values, and they have fallen before. After the 2008 recession, the value of property taxed for schools fell by about a quarter from 2007-08 to 2011-12, according to the Department of Education. Lawmakers raised the school tax rate, but it still brought in about $1 billion less. State money for schools fell by about $1 billion too.
+
+If values fell again, lawmakers would have to choose who pays. Property owners could pay a higher rate. The state could add money. Or schools could get less per student. Less per student would also mean smaller scholarships, because each general scholarship is worth what the district gets per student. One rule is already set: if the state's school money runs short during a year, scholarships are paid in full and districts are cut, as the last post described. Charter schools are public schools in Florida, so they are cut too.
+
+It also matters where the money comes from. State lawmakers set the required school tax, but it shows up on local tax bills. And the formula gives more state money to districts whose property is worth less, so a district hit harder by falling values gets more help, as long as lawmakers fund the formula. School taxes that local voters approve on their own get no such help.
 
 This year, property taxes became a political fight. Gov. Ron DeSantis pushed a constitutional amendment to cut homeowners' property taxes. Lawmakers took school taxes out of it before it went to voters, who approved it on Nov. 3. School property taxes are not directly affected.
 
@@ -57,6 +61,10 @@ Sources for this post:
 8. Voters' approval: WUSF, "Florida voters approve Amendment 3 property tax reduction," Nov. 3, 2026. https://www.wusf.org/politics-issues/2026-11-03/florida-2026-election-results-voters-approve-amendment-3-property-tax-reduction
 9. Sen. Burgess's statement and the Senate's per-student figures: Florida Senate, "Florida's Balanced Budget Holds the Line on Spending, Maintains Strong Reserves," May 26, 2026, with budget summary. https://flsenate.gov/PublishedContent/Offices/President/Budget_Release_and_Summary_Combined.pdf
 10. Andrew Spar's statement: Danielle Prieur, "DeSantis pitched a record-size education budget," Central Florida Public Media / WUSF, Feb. 4, 2025. https://www.wusf.org/education/2025-02-04/desantis-pitched-record-size-education-budget-florida-teacher-union-concerns
+11. School taxable value, July 2007, and the falls in 2009 and 2010: Florida Office of Economic and Demographic Research, Ad Valorem Estimating Conference, March 7, 2011. https://www.edr.state.fl.us/Content/conferences/advalorem/archives/110307advalorem.pdf
+12. 2011-12 school taxable value, required tax rate and amount, and state funding: Florida Department of Education, 2011-12 FEFP Final Calculation, Nov. 8, 2012 (https://cdn.fldoe.org/core/fileparse.php/7507/urlt/0076996-11-12-final.pdf). 2007-08: FEFP Final Calculation (https://www.fldoe.org/file/7507/0077043-07-08fefp-finalcalc-1.pdf).
+13. Scholarship amounts: Section 1002.394(12)(a), Florida Statutes. https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.394.html
+14. A school board must levy the required tax to get state money; voter-approved school taxes are outside the formula: Section 1011.71(1) and (9), Florida Statutes. https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.71.html
 
 ---
 
@@ -109,11 +117,26 @@ Method for every per-student figure: (Total State Funding less the scholarship a
 | State's part per student about a sixth lower | 5,246 to 4,340: down 17.3 percent |
 | Lawmakers cut the rate for the required school tax by about a fifth (draft 6 wording) | Required local effort 3.888 mills (2019-20) to 3.087 mills (2024-25): down 20.6 percent. The districts' discretionary 0.748 mills is not part of the required tax, so the post names the required tax |
 | Hit its low in 2022-23; risen a little since as property taxes grew (draft 6 wording) | Table above: 9,315 (2019-20), 8,584 (2022-23), 8,881 (2024-25). Down 731 to 2022-23, more than the whole five-year drop of 434; up 297 since, with local per student up 493 and state per student down 196 |
+| Values fell about a quarter, 2007-08 to 2011-12, according to the Department of Education (draft 8) | 2007-08 FEFP Final Calculation (Dec. 12, 2008), state-wide summary: "School Taxable Value: 1,822,713,880,796." 2011-12 Final Calculation (Nov. 8, 2012), p. 2: "School Taxable Value: 1,385,846,696,347." Down $436.9B, 24.0 percent. Both read for this draft |
+| After the 2008 recession | School taxable value by year (EDR, Ad Valorem Estimating Conference, March 7, 2011, July 1 certified, $ millions): 2008 1,818,991.3; 2009 1,622,946.1 (down 10.8 percent); 2010 1,445,620.5 (down 10.9 percent). Percentages checked by our arithmetic |
+| Lawmakers raised the school tax rate, but it still brought in about $1B less | Required local effort millage 4.843 (2007-08 Final Calculation) to 5.446 (2011-12 Final Calculation), up 12.4 percent. "Total Required Local Effort": $7,902,582,747 to $6,937,607,602, down $965.0M (12.2 percent). Both read for this draft. "The school tax" here is the required tax, the one lawmakers set |
+| State money for schools fell about $1B | "TOTAL STATE FUNDING: 9,709,211,881" (2007-08 Final Calculation) to "TOTAL STATE FUND: 8,709,379,680" (2011-12). Down $999.8M (10.3 percent) |
+| Three choices: higher rate, more state money, less per student | Follows from the formula: lawmakers set the total and the required local effort each year; the state pays the rest (s. 1011.62(4), F.S.). Our reading, stated as the options the law leaves open |
+| Each general scholarship is worth what the district receives per student | s. 1002.394(12)(a)1, F.S.: "100 percent of the funds per unweighted full-time equivalent" in the FEFP (post 5 table). The disability scholarship is set differently, hence "general" |
+| State lawmakers set the required school tax; it shows up on local tax bills | s. 1011.62(4)(a)1.a: the commissioner computes the millage that raises the amount the Legislature prescribes. s. 1011.71(1): "each district school board desiring to participate in the state allocation" levies "the minimum millage rate necessary to provide the district required local effort for the current year" |
+| The formula gives more state money to districts whose property is worth less; a district hit harder by falling values gets more help, if funded | Each Final Calculation: Gross State FEFP less Required Local Effort = Net State FEFP (2011-12, p. 2). One statewide rate applies to each district's value, so a district with less value raises less and its state share is larger. Our reading of the formula. The cap in s. 1011.62(4)(a)1.b (85 or 90 percent of a district's formula total) touches only a few high-value districts |
+| School taxes that local voters approve get no such help | s. 1011.71(9), F.S. (2026): voted operating millage, "for a maximum of 4 years"; its proceeds "do not become a part of the calculation of the Florida Education Finance Program total potential funds" |
 | Cross-check against the project spreadsheet (2 Dec) | "State vs local" sheet: state share 56.3 percent (2019-20), local share 51.1 percent (2024-25); state kept by public schools $12,142.4M (2019-20) and $12,409.9M (2024-25); local $9,415.0M and $12,986.4M. "Per student" sheet: $9,318 (2019-20), $8,615 (2022-23), $8,881 (2024-25). Matches the post's rounded figures. The sheet's 2019-20 McKay deduction is $221.6M against the $223.4M used here, so its scholarship growth is $2,849.4M, not $2,847.5M; both round to $2.8 billion. Its 2022-23 per-student figure is about $30 higher because of its CPI method (notes) |
 
 ---
 
 ## Notes: details kept out of the main text
+
+- **A 10 percent fall now (draft 7's text, cut in draft 8 for simplicity).** Values fell about 10.8 and 10.9 percent in 2009 and 2010 (EDR). A 10 percent fall in 2024-25 values would cut the required tax by about $1.04 billion at the 3.087-mill rate ($10,377,115,280 x 10 percent, our arithmetic); the rate would have to rise to about 3.43 mills to raise the same amount. An illustration, not a forecast: values are set a year ahead, and the homestead cap means market prices and taxable values do not move one for one.
+- **2007-08 and 2011-12 prorations.** The 2007-08 Final Calculation shows a "Proration to Funds Available" of $3,608,991; 2011-12 a "Proration to Appropriation" of $45,894,781. Prorations predate universal vouchers.
+- **Money per student in the recession.** Total funds per unweighted FTE: $7,126.33 (2007-08 Final Calculation) to $6,217.18 (2011-12), down 12.8 percent before inflation; enrollment (unweighted FTE) up 1.4 percent, 2,631,277.10 to 2,667,058.44. Both Final Calculations read 2 Dec.
+- **Federal stimulus in 2009-11.** The project spreadsheet notes about $0.9 billion a year outside the formula. Not checked in a primary source.
+- **Homestead cap and the property tax debate.** See drafts/post-06b/post-06b-draft-1.md for the 3 percent homestead cap, its absence for other property's school taxes, and the June 2026 quotes (Gov. DeSantis, Speaker-designate Garrison, Joe McGehee).
 
 - **2007-08 (in draft 1's text, cut in draft 2).** About $10,500 per student in 2024-25 dollars, state 51 percent and local 49 percent (table above). The required local effort was $7,902,582,747 at 4.843 mills, about the same in dollars as 2019-20 (2007-08 Final Calculation, https://www.fldoe.org/file/7507/0077043-07-08fefp-finalcalc-1.pdf). Enrollment 2,666,811 (NCES Digest 2012, Table 36). Money per student fell in the recession and had not recovered by 2019-20.
 - **The school share of the amendment, had it applied.** Bloomberg reported that a fiscal analysis put the cut to school district property tax revenue at $3.4 billion in 2027 and $5.6 billion in 2028 if schools had been included. The primary analysis was not found; the House staff analysis of the enacted version estimates only non-school losses ($4.95 billion in 2027-28, $8.78 billion in 2028-29, $11.86 billion recurring). Use only after finding the primary estimate.
@@ -132,6 +155,21 @@ Method for every per-student figure: (Total State Funding less the scholarship a
 ---
 
 ## Editor's notes
+
+**Draft 8 (2 Dec 2026, RJ: "Verify. Also keep things as simple as possible."):**
+- Verified the open items. The 2007-08 Final Calculation (Dec. 12, 2008) was read: school taxable value $1,822,713,880,796, required rate 4.843 mills, required tax $7,902,582,747, Total State Funding $9,709,211,881, unweighted FTE 2,631,277.10. All match what draft 7 used from the school boards association's compilation. The fall in values is now measured with the department's own figures for both years (24.0 percent; draft 7 used the economists' July 2007 figure, 24.1 percent). The 2009 and 2010 falls were checked by arithmetic from the economists' table.
+- Simplified the three new paragraphs: shorter sentences, plain words, and fewer numbers. Dropped the mill rates, the 12 percent and the 10 percent scenario (moved to the notes). Kept two numbers: about a quarter, and about $1 billion (twice).
+- "The school tax rate" in the precedent paragraph means the required tax, as in the earlier paragraph; noted in the fact-check table.
+- About 690 words of post text.
+
+**Draft 7 (2 Dec 2026, RJ: "still light on the implications. What happens if say house prices go down? Who pays for the funding gap, if anyone, and why does it matter if the money comes from local or state sources?"):**
+- The paragraph that began "The arrangement depends on property values" became three: the 2007-12 precedent and what a 10 percent fall would mean now; who pays (property owners, the state or students, with the scholarship link and the shortfall rule kept); and why local or state matters (who decides, and the formula's backstop for districts, which voter-approved taxes lack).
+- Cut "The number of public school students has stayed about the same." The per-student figures already account for enrollment, and 2.86 million is in the fact-check table.
+- Order: the recession example steps back in time inside the risk paragraph. It is introduced as a precedent ("they have fallen before") so the post's main line stays 2019-20 to 2026.
+- New sources 11-14. The 2011-12 Final Calculation was read for this draft. The 2007-08 rate and required tax come from the 2007-08 Final Calculation as compiled by the Florida School Boards Association; re-read before posting.
+- Kept out (in the separate draft, drafts/post-06b/post-06b-draft-1.md): the homestead 3 percent cap and its absence for other property's school taxes, the quotes from Gov. DeSantis, Speaker-designate Garrison and Joe McGehee on the property tax debate, and federal stimulus in 2009-11 (not confirmed in a primary source).
+- Image unchanged.
+- About 710 words of post text, up from about 560; within the 500-800 guide.
 
 **Draft 6 (2 Dec 2026, final review before check-in, at RJ's request):**
 - Fixed "Most of the drop came by 2022-23." The fall to 2022-23 ($731) was larger than the whole five-year drop ($434), so it was not "most" of it. Now: money per student hit its low in 2022-23 and has risen a little since as property taxes grew. This also gives the fair measure of scale after the 5 percent figure.
