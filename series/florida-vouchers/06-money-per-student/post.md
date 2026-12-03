@@ -9,7 +9,7 @@ updated: 2026-12-02
 
 # Post 6 of 12: Public schools' money per student, and the property tax backstop
 
-Draft 12, 2 Dec 2026. RJ's clarity fixes: every "this", "that" and "the reason" now names what it refers to, and the shortfall rule is reconciled with the budget choices. Parts: the post text, the first comment (sources), the fact-check table, the notes (details kept out of the main text), and the editor's notes. Image: [image.png](image.png).
+Draft 13, 3 Dec 2026. Refocused on vouchers at RJ's request: property-tax material kept only where it bears on vouchers. Parts: the post text, the first comment (sources), the fact-check table, the notes (details kept out of the main text), and the editor's notes. Image: [image.png](image.png).
 
 ---
 
@@ -31,15 +31,9 @@ Property taxes supplied the growth instead. Lawmakers lowered the state-set scho
 
 Even so, money per public school student has not kept up with prices. After inflation, it is about 5 percent lower than in 2019-20, by our calculation from state and federal data. The low point was 2022-23, when inflation was high and before vouchers were open to every child. Money per student has risen a little since.
 
-Leaning on property taxes works only while property values hold up, and they have fallen before. After the 2008 recession, Lee County, around Fort Myers, collected $92 million less from the state-set school tax in 2011-12 than in 2007-08, according to the department. The state made up about four-fifths of the loss. Even so, Lee's schools had about 8 percent less formula money per student, before inflation. Statewide, school property values fell about a quarter, and state school money fell too.
+Leaning on property taxes works only while property values hold up, and they have fallen before. After the 2008 recession, the value of property taxed for schools fell about a quarter. By 2011-12, the state-set school tax raised about $1 billion less than in 2007-08, and state school money fell by about $1 billion too, according to the department.
 
-Lawmakers decide every year how much property owners pay. For 2025-26, they kept the tax rate about the same. Because values rose, owners paid $532 million more. Owners see the state-set school tax on their local notices, labeled "Public Schools: By State Law."
-
-If values fell again, lawmakers would choose in the next budget who covers the gap. They could have owners pay a higher rate, add state money, or let money per student fall. Less money per student would shrink scholarships too, because each general scholarship is worth what the district gets per student. Any added state money would go into the same pot that pays for scholarships. The two share that pot, but not equally. If it proves too small during the school year, for example because more families use scholarships than expected, the law pays scholarships in full and cuts districts, as post 5 showed. Charter schools are public schools in Florida, so they are cut too.
-
-The state's part also evens out rich and poor districts. In Collier County, around Naples, the school tax covered about nine-tenths of the schools' formula money in 2024-25. In rural Holmes County, in the Panhandle, the school tax covered less than a tenth, and the state paid the rest. Collier still got more per student, about $10,900 to Holmes's $9,300, partly because the formula pays more where wages are higher.
-
-Taxes that local voters approve on their own are different. Sarasota County voters first approved an extra school tax in 2002 and have renewed it ever since. In 2023-24 it raised about $104 million for teacher pay, arts and a longer school day. Hernando County, north of Tampa, charges the same rate but has less property value per student. Per student, Sarasota's tax raises roughly $2,150 and Hernando's about $660, by our arithmetic. Such taxes let a community choose to spend more. But the state does not even them out, and they shrink when local values fall.
+If values fell again, vouchers and public schools would be tied together in three ways. First, lawmakers would choose in the next budget who covers the gap: owners, through a higher rate; the state, with more money; or students, through less money per student. Any added state money would go into the same pot that pays for scholarships. Second, less money per student would shrink scholarships too, because each general scholarship is worth what the district gets per student. Third, the two do not share the pot equally. If it proves too small during the school year, for example because more families use scholarships than expected, the law pays scholarships in full and cuts districts, as post 5 showed. Charter schools are public schools in Florida, so they are cut too.
 
 This year, property taxes became a political fight. Gov. Ron DeSantis pushed a constitutional amendment to cut homeowners' property taxes. Lawmakers took school taxes out of it, and voters approved it on Nov. 3. School property taxes are not directly affected.
 
@@ -65,13 +59,9 @@ Sources for this post:
 8. Voters' approval: WUSF, "Florida voters approve Amendment 3 property tax reduction," Nov. 3, 2026. https://www.wusf.org/politics-issues/2026-11-03/florida-2026-election-results-voters-approve-amendment-3-property-tax-reduction
 9. Sen. Burgess's statement and the Senate's per-student figures: Florida Senate, "Florida's Balanced Budget Holds the Line on Spending, Maintains Strong Reserves," May 26, 2026, with budget summary. https://flsenate.gov/PublishedContent/Offices/President/Budget_Release_and_Summary_Combined.pdf
 10. Andrew Spar's statement: Danielle Prieur, "DeSantis pitched a record-size education budget," Central Florida Public Media / WUSF, Feb. 4, 2025. https://www.wusf.org/education/2025-02-04/desantis-pitched-record-size-education-budget-florida-teacher-union-concerns
-11. School taxable value, July 2007, and the falls in 2009 and 2010: Florida Office of Economic and Demographic Research, Ad Valorem Estimating Conference, March 7, 2011. https://www.edr.state.fl.us/Content/conferences/advalorem/archives/110307advalorem.pdf
-12. 2011-12 school taxable value, required tax rate and amount, and state funding: Florida Department of Education, 2011-12 FEFP Final Calculation, Nov. 8, 2012 (https://cdn.fldoe.org/core/fileparse.php/7507/urlt/0076996-11-12-final.pdf). 2007-08: FEFP Final Calculation (https://www.fldoe.org/file/7507/0077043-07-08fefp-finalcalc-1.pdf).
-13. Scholarship amounts: Section 1002.394(12)(a), Florida Statutes. https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.394.html
-14. A school board must levy the required tax to get state money; voter-approved school taxes are outside the formula: Section 1011.71(1) and (9), Florida Statutes. https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.71.html
-15. The yearly notice of proposed property taxes lists the required school tax as "By State Law": Section 200.069(3) and (4)(a), Florida Statutes. https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0200/Sections/0200.069.html
-16. Lee, Collier, Holmes, Sarasota and Hernando figures: Florida Department of Education, FEFP Final Calculations for 2007-08, 2011-12 and 2024-25 (district tables; links in sources 1, 12), and 2025-26 (https://www.fldoe.org/finance/fl-edu-finance-program-fefp/fl-edu-finance-program-fefp-calculatio.stml).
-17. Sarasota's voter-approved tax: Sarasota County Schools, "Referendum" (https://www.sarasotacountyschools.net/referendum); Ian Swaby, "Sarasota County Schools millage referendum is top performer in state," Your Observer, Nov. 8, 2024 (https://www.yourobserver.com/news/2024/nov/08/sarasota-schools-millage-referendum); Ari Angelo, WUSF, Oct. 29, 2024, for Sarasota's 2023-24 and Hernando's 2023 amounts (https://www.wusf.org/politics-issues/2024-10-29/tampa-bay-area-school-referendums-teacher-pay-arts-programs-building-maintenance).
+11. 2011-12 school taxable value, required tax rate and amount, and state funding: Florida Department of Education, 2011-12 FEFP Final Calculation, Nov. 8, 2012 (https://cdn.fldoe.org/core/fileparse.php/7507/urlt/0076996-11-12-final.pdf). 2007-08: FEFP Final Calculation (https://www.fldoe.org/file/7507/0077043-07-08fefp-finalcalc-1.pdf).
+12. Scholarship amounts: Section 1002.394(12)(a), Florida Statutes. https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.394.html
+13. A school board must levy the required tax to get state money; voter-approved school taxes are outside the formula: Section 1011.71(1) and (9), Florida Statutes. https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.71.html
 
 ---
 
@@ -168,6 +158,13 @@ Method for every per-student figure: (Total State Funding less the scholarship a
 
 ## Notes: details kept out of the main text
 
+- **Cut in draft 13 as off the voucher topic (all sourced; see the fact-check rows marked drafts 9-11):**
+  - Lee County, 2007-08 to 2011-12: required tax down $92 million; the state made up about four-fifths; formula money per student down about 8 percent before inflation.
+  - Who decides: for 2025-26 lawmakers kept the required rate about the same (3.087 to 3.092 mills) and owners paid $532 million more; tax notices list the tax as "Public Schools: By State Law" (s. 200.069).
+  - Rich and poor districts: in 2024-25 the required tax covered about nine-tenths of Collier's formula money and less than a tenth of Holmes's; per student about $10,900 and $9,300.
+  - Voter-approved taxes: Sarasota's 1-mill tax (since 2002; about $104 million in 2023-24) and Hernando's (about $17 million in 2023); roughly $2,150 vs $660 per student. Outside the formula (s. 1011.71(9)).
+  - Possible home: post 7 (what it means for a school district), or a reply to comments.
+
 - **A 10 percent fall now (draft 7's text, cut in draft 8 for simplicity).** Values fell about 10.8 and 10.9 percent in 2009 and 2010 (EDR). A 10 percent fall in 2024-25 values would cut the required tax by about $1.04 billion at the 3.087-mill rate ($10,377,115,280 x 10 percent, our arithmetic); the rate would have to rise to about 3.43 mills to raise the same amount. An illustration, not a forecast: values are set a year ahead, and the homestead cap means market prices and taxable values do not move one for one.
 - **2007-08 and 2011-12 prorations.** The 2007-08 Final Calculation shows a "Proration to Funds Available" of $3,608,991; 2011-12 a "Proration to Appropriation" of $45,894,781. Prorations predate universal vouchers.
 - **Money per student in the recession.** Total funds per unweighted FTE: $7,126.33 (2007-08 Final Calculation) to $6,217.18 (2011-12), down 12.8 percent before inflation; enrollment (unweighted FTE) up 1.4 percent, 2,631,277.10 to 2,667,058.44. Both Final Calculations read 2 Dec.
@@ -191,6 +188,15 @@ Method for every per-student figure: (Total State Funding less the scholarship a
 ---
 
 ## Editor's notes
+
+**Draft 13 (3 Dec 2026, RJ: "remember the topic is vouchers. it seems we have veered off a bit?"):**
+- Kept the property-tax material only where it bears on vouchers: vouchers took most of the new state money, property taxes supplied the growth instead, and what a fall in values would mean for vouchers and public schools.
+- Cut to the notes: the Lee County example (one statewide recession sentence stays), the 2025-26 "who decides" paragraph, Collier and Holmes, and Sarasota and Hernando.
+- The "if values fell" paragraph now names the three links to vouchers: the same pot, scholarship amounts tied to per-student money, and the rule that pays scholarships first when the pot runs short.
+- Headline and summary unchanged; a voucher-led headline is an option for RJ (editor's suggestion: "As Vouchers Took New State Money, Florida's Public Schools Leaned on Property Taxes").
+- Fact-check rows from drafts 8-12 kept; those for cut text now support the notes.
+- First comment: removed the sources used only by the cut text (economists' taxable values, tax-notice statute, district examples, Sarasota referendum); renumbered.
+- About 630 words of post text.
 
 **Draft 12 (2 Dec 2026, RJ's clarity questions):**
 - "The reason is where new state money went": now "The state's share fell because of where new state money went."
