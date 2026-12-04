@@ -9,7 +9,7 @@ updated: 2026-12-04
 
 # Post 7 of 12: What it means for a school district
 
-Draft 6, 4 Dec 2026. The in-year shortfall paragraph cut and the administration section rewritten, at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. No image yet.
+Draft 6, 4 Dec 2026. The in-year shortfall paragraph cut and the administration section rewritten, at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
 
 ---
 
@@ -149,6 +149,7 @@ Sources for this post:
 - RJ: the administration section's "content is good but style is lacking." Same facts, now four short paragraphs in order: how small administration is; how it grew as students left (one comparison per sentence); what the board said and did; Scafidi's view, with the critic's concession last. "Mostly district office roles and positions already vacant" is now two plain sentences ("mostly in the district office"; "Most of those jobs were already vacant": about 700 of 1,000, WLRN, May 11, 2026). "K-12 costs" is now "school costs." Holness's quote now runs inside the sentence instead of opening it.
 - Fact-check rows unchanged; the shortfall rows now support the notes.
 - About 740 words of post text, down from about 790.
+- Image added (RJ: "Make sure there are images"): how Broward's public schools lost about 24,000 students, 2020-21 to 2025-26, split into about 4,200 from fewer children and about 19,900 from families choosing other schooling, with the three supporting figures (260,715 to 236,667; children aged 5 to 17 down 1.6 percent; private schools up about 6,500, 2022-23 to 2024-25). Every number matches the text and the fact-check table. Sources and the method are printed on the image. 1080 by 1080. The series plan had proposed "where a Florida school dollar goes"; this image shows the post's main finding instead.
 
 **Draft 5 (3 Dec 2026, RJ: "same kind of comments on content and style" as post 6: stay on vouchers, plain language, every claim tied to a real example, about 800 words, consistent with posts 5 and 6):**
 - On topic. Cut the board-pay sentence, the unattributed "new duties" line, the under-5 count and the bus figure (all to the notes). Added a plain paragraph on what vouchers do to a district's money: each general scholarship is worth what the district gets per student, so a district loses about the same whether a student moves away or leaves with one.
