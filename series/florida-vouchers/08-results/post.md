@@ -9,7 +9,7 @@ updated: 2026-12-04
 
 # Post 8 of 12: Results, for voucher students and for the public schools they leave
 
-Draft 1, 4 Dec 2026. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. No image yet.
+Draft 1, 4 Dec 2026. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
 
 ---
 
@@ -102,6 +102,7 @@ Sources for this post:
 | 2024-25: 497,284 scholarship students, about one per six public students; post 1 | Auditor General 2026-046, Tables 2-4: 497,284. Public students 2,859,600 (NCES CCD 2024-25); 2,859,600 / 497,284 = 5.75. Same as post 1. Note: not the same measure as the 3.6 percent (that is Tax Credit students over all K-12 students); 497,284 / (2,859,600 + 497,284) = 14.8 percent |
 | 2023: most new scholarship students already in private school; leavers less likely to be poor; post 2 | Post 2: Step Up, fall 2023, 69 percent of 122,895 new students had been in private school. FSU LSI FES report (June 2025): 41.5 vs 51.9 percent free or reduced-price lunch |
 | Money per public student about 5 percent lower than 2019-20 after inflation; post 6 | Post 6: "After inflation, it is about 5 percent lower than in 2019-20, by our calculation from state and federal data" |
+| Image: test percentiles 49th and 45th; college 51% vs 57%; 50th vs about 56th | Same sources as the rows above. 57% = 51% + 6 points (Urban, p. 6; comparison rate 51%). 56th = Φ(0.14) = 0.556, our conversion, labeled as such on the image. Panel 3 shows a gap between groups, not their actual percentiles; the note on the image says so |
 | We found no study yet of universal vouchers' effects on leavers or stayers | Searches 4 Dec 2026 (Google Scholar-style web searches, NBER, Urban, Education Next, FSU LSI). The LSI reports describe test levels, not effects. Stated as our search, not as a fact about all research |
 
 **Caveats:**
@@ -139,4 +140,4 @@ Sources for this post:
 - Flagged rather than filled: no study of universal vouchers' effects (stated as our search); no Florida study of students with disabilities; three quotes to re-check character for character (caveat 1).
 - Moved to notes: FES 2023-24 scores, returnees, high-school entrants' college results, the failing-school voucher studies, Louisiana after four years, D.C., Cowen's other arguments.
 - About 850 words of post text, above the 800 target. Cuts if RJ wants it shorter: the Family Empowerment sentence in paragraph 3, the absences-and-suspensions sentence, or the Louisiana sentence (to the notes).
-- No image yet. Plan's idea: test scores vs. college results side by side. A simpler option: three bars, "what each study measured and found" (tests: about the same; college: +6 points; public schools nearby: +0.14 SD).
+- Image (added at RJ's request, same day): "What Florida's voucher studies found," three panels: 2023-24 test percentiles against the national middle; college enrollment 57 vs 51 percent; public school students' gap of 0.14 SD shown as 50th vs about 56th percentile. Sources and the low-income-era caveat printed on the image.
