@@ -9,7 +9,7 @@ updated: 2026-12-04
 
 # Post 8 of 12: Results, for voucher students and for the public schools they leave
 
-Draft 4, 4 Dec 2026. Leads with what Florida's law requires and what its reports do and don't show, and separates "not shown to work" from "shown to fail," at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
+Draft 5, 5 Dec 2026. Corrects "different tests" (RJ asked: not FAST?). Draft 4, 4 Dec 2026: Leads with what Florida's law requires and what its reports do and don't show, and separates "not shown to work" from "shown to fail," at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
 
 ---
 
@@ -23,11 +23,11 @@ After 25 years, and $4 billion in 2024-25 alone, Florida cannot say whether its 
 
 Florida requires voucher students in grades 3 to 10 to take a national test each year. (Florida calls its vouchers scholarships.) Their schools send the scores to a state university, which the law pays up to $250,000 a year to report on them. The report must include, "to the extent possible," a comparison with public school students from similar backgrounds, and the Department of Education must supply public school data for it.
 
-The reports we checked, from 2015 to 2025, did not make that comparison. Public school students take a different test, so "such a comparison may not be valid," Florida State University researchers wrote in the latest, in June 2025. The reports do list average progress at each private school with at least 30 tested students. We found no report yet on 2024-25.
+The reports we checked, from 2015 to 2025, did not make that comparison. Public school students take the state test, now called FAST. Each private school chooses its own test: one from a state list of national tests or, if it asks, FAST. The reports do not say how many chose FAST. Because the tests differ, "such a comparison may not be valid," Florida State University researchers wrote in the latest report, in June 2025. The reports do list average progress at each private school with at least 30 tested students. We found no report yet on 2024-25.
 
 The June 2025 report covered 2023-24, the first year vouchers were open to every child. Students on the main voucher, the Family Empowerment Scholarship, scored a little above the national middle in reading and math. A year earlier, they had scored at or below it. The report does not say why. Who took the test also changed: in the fall of 2023, most new scholarship students had already been in private school, as the second post in this series reported. A change in who takes a test can raise the average without anyone learning more.
 
-Florida once did compare. When its Tax Credit Scholarship served only low-income children, the state's first evaluator, economist David N. Figlio, then at the University of Florida, compared scholarship students with similar children in public school. In 2011, he found their progress about the same and judged that the scholarship "likely has small positive effects."
+Florida once did compare. When its Tax Credit Scholarship served only low-income children, the state's first evaluator, economist David N. Figlio, then at the University of Florida, compared scholarship students with similar children in public school. He faced the same problem of different tests and worked around it, using students who had taken both to translate scores; he called the results "still just estimates." In 2011, he found their progress about the same and judged that the scholarship "likely has small positive effects."
 
 Later studies looked past test scores. In 2019, the Urban Institute, a Washington research group, followed students who joined the Tax Credit program from 2003 to 2011, alongside similar public school students. Of those who joined in elementary or middle school, about 57 in 100 went to college, against 51 in 100 of the others. About one more student in 100 earned a bachelor's degree. The study did not report what they studied, and the authors cautioned that the two groups "could differ in unmeasured ways."
 
@@ -75,6 +75,11 @@ Sources for this post:
 
 | Claim in the post | Source and what it says |
 |---|---|
+| Public school students take the state test, now called FAST | Ch. 2022-16, Laws of Florida (SB 1048): replaced the Florida Standards Assessments with a progress-monitoring system starting in 2022-23 (ELA grades 3-10, math 3-8) (Senate bill summary). FTC and FES Reports 2024, p. 1: "public school students take the Florida Assessment of Student Thinking (FAST)." Earlier: FCAT (through 2013-14), FSA (2014-15 to 2021-22) |
+| Each private school chooses: a national test from a state list or, if it asks, FAST | s. 1002.394(9)(c)1-2, F.S.: administer "one of the nationally norm-referenced tests that are identified by the department," or "Administer the statewide assessments ... if the private school chooses to offer the statewide assessments," by written request by March 1. FTC Report 2024, p. 2: "Alternatively, participating students may be administered the Florida Assessment of Student Thinking (FAST)." The approved list includes i-Ready, NWEA MAP, Iowa/ITBS, Stanford 10, TerraNova, STAR, CTP, ACT, SAT, PSAT and others (p. 2) |
+| The reports do not say how many chose FAST | FTC and FES Reports 2024: no count of students by test, and FES students' own FAST scores are not presented. Earlier reports did give counts (Figlio 2011, pp. 9-10: Stanford 69.2 percent, Iowa 20.6 percent, TerraNova 3.7 percent in 2009-10) |
+| "Because the tests differ" | FTC Report 2024, p. 1: "Because there is no correspondence between the FAST and the nationally norm-referenced tests that FTC students take," LSI "holds that it is not valid to make these comparisons" |
+| Figlio faced the same problem, used students who took both, "still just estimates" | Figlio 2011: public students took FCAT and "no longer take a directly comparable nationally norm-referenced test" (p. 23); concordance built from 2007-08 students who took both FCAT and the Stanford test (p. 24); "the constructed NRT equivalents to FCAT scores are still just estimates" (p. 40). Correlations about 0.8 (pp. 25-26) |
 | After 25 years; $4 billion in 2024-25 | 1999 (McKay pilot, Opportunity Scholarship) to 2024-25 (post 1). Auditor General 2026-046, Tables 2-4: $3,978.3 million in 2024-25 (post 1) |
 | Florida cannot say whether vouchers help students learn more than in public school | Follows from the rows below: the state's reports make no comparison with public school students, and no study covers the program since 2018. Stated as what the state can show, not as a finding that vouchers fail |
 | Grades 3 to 10 take a national test each year; schools send scores to a state university | s. 1002.394(9)(c)1, F.S.: "Annually administer or make provision for students participating in the program in grades 3 through 10 to take one of the nationally norm-referenced tests"; "By August 15 of each year, a participating private school must report the scores of all participating students to a state university." Students with disabilities may be exempt. Schools may instead give the state test (9)(c)2 |
@@ -154,6 +159,12 @@ Sources for this post:
 ---
 
 ## Editor's notes
+
+**Draft 5 (5 Dec 2026, RJ: "'the two groups take different tests' not FAST?"):**
+- RJ was right to question it. "Different tests" was too broad. Private schools may give FAST (s. 1002.394(9)(c)2), but each school chooses its test, and the state list of national tests is the default. The reports don't say how many give FAST, and they don't show voucher students' own FAST scores. The post now says this.
+- Added that the first evaluator faced the same problem and got around it with students who took both tests, calling the results "still just estimates." This is documented. The post doesn't say why later reports didn't do the same.
+- History in the table: FCAT through 2013-14, FSA 2014-15 to 2021-22, FAST since 2022-23 (ch. 2022-16).
+- About 955 words. A trim to about 800 is needed before posting.
 
 **Draft 4 (4 Dec 2026, RJ: "if a study could show improvements, it would have been funded ... if we take the view that unproven things are not working what should we conclude? Same about data published or not published by the state / stepup"):**
 - New lead on what Florida's law requires and what the reports deliver. The law requires an annual national test, a report by a state university (up to $250,000 a year), and, "to the extent possible," a comparison with similar public school students using data the department must supply. The reports we checked (2015-2025) did not make that comparison, citing different tests. That is the documented transparency finding. No motive is stated or implied.
