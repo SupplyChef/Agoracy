@@ -1,15 +1,15 @@
 ---
-title: "Fewer Children, or Families Choosing Other Schools?"
+title: "Empty Seats, Closed Schools: What Vouchers Mean for a School District"
 series: florida-vouchers
 number: 7
 status: draft
 image: image.png
-updated: 2026-12-04
+updated: 2026-12-10
 ---
 
 # Post 7 of 12: What it means for a school district
 
-Draft 6, 4 Dec 2026. The in-year shortfall paragraph cut and the administration section rewritten, at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
+Draft 7, 10 Dec 2026. Tightened around the practical consequences of vouchers for school districts, with examples from Broward, Duval and Sarasota, at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png) (unchanged; its numbers still match the text).
 
 ---
 
@@ -17,33 +17,25 @@ Draft 6, 4 Dec 2026. The in-year shortfall paragraph cut and the administration 
 
 Florida vouchers, 7 of 12
 
-Fewer Children, or Families Choosing Other Schools?
+Empty Seats, Closed Schools: What Vouchers Mean for a School District
 
 On Dec. 15, the Broward County School Board is scheduled to vote on which schools to close next year. The district says it has more than 60,000 empty seats. It also says that, as enrollment has fallen, it has "more than $430 million less in our budget."
 
-This fall, Broward's public schools enrolled 12,343 fewer students than a year earlier, according to a district memo. That count includes charter schools, which are public schools in Florida. The memo gives no reason for the drop.
+The money follows the students. Florida's school funding formula pays each district for the students it enrolls. Each general scholarship, as Florida calls a voucher, is worth what the district receives per student, as the fifth post described. So a district loses about the same amount whether a student moves away or leaves with a scholarship.
 
-Two other records suggest one. From 2020-21 to 2025-26, Broward's public schools lost about 24,000 students, or 9 percent, according to district counts. Over the same years, the number of children aged 5 to 17 in the county fell only 1.6 percent, according to Census Bureau estimates. Had public schools kept the same share of the county's children, they would have lost about 4,200 students. The other 19,900, about five in six of the students lost, went to other kinds of schooling, by our calculation from those records.
+In Broward, most of the students who left did not move away. From 2020-21 to 2025-26, the county's public schools, including charter schools, lost about 24,000 students, or 9 percent, according to district counts. Over the same years, the number of children aged 5 to 17 in the county fell only 1.6 percent, according to Census Bureau estimates. By our calculation from those records, about five in six of the students lost went to other kinds of schooling.
 
-The records do not say how many of those families used a voucher, which Florida calls a scholarship. Since 2023, every child in the state can get one. Broward's private schools added about 6,500 students from 2022-23 to 2024-25, according to the Department of Education. Statewide, at least six in ten private school students had a scholarship in 2024-25, as the third post in this series reported. Other families pay tuition themselves or home-school. Charter schools are not part of the shift: Broward's charter enrollment barely changed over those five years.
+The records do not say how many used a scholarship. Since 2023, every child in Florida can get one. Broward's private schools added about 6,500 students from 2022-23 to 2024-25, according to the Department of Education. Statewide, at least six in ten private school students had a scholarship in 2024-25, as the third post reported. Broward's charter schools barely grew.
 
-Fewer children will matter more later. The district expects 10,800 fewer elementary students by 2030-31, according to its enrollment forecast as reported by WLRN.
+A district's costs do not fall as fast as its enrollment. Statewide, about 22 percent of district spending in 2022-23 went to buildings, including construction and debt, according to the National Center for Education Statistics. Broward's own summary: "Operating costs exceed revenue."
 
-Either way, the district loses money. Florida's school funding formula pays each district for the students it enrolls. Each general scholarship is worth what the district receives per student, as the fifth post described. So a district loses about the same amount whether a student moves away or leaves with a scholarship.
+So districts close schools. In November 2024, the Duval County School Board in Jacksonville voted to merge three elementary schools into nearby ones in 2025-26, under a long-term plan that schedules more mergers, according to Action News Jax. In January 2026, Broward's board voted to close six schools. Each closure saves about $1.2 million a year on average, according to district figures reported by WLRN. "We can no longer afford to operate the same number of facilities while serving fewer and fewer students each year," Broward Superintendent Howard Hepburn said in October.
 
-A district's costs do not fall as fast as its enrollment. Statewide, about 22 percent of district spending in 2022-23 went to buildings, including construction and debt, according to the National Center for Education Statistics. In Broward, the result is 60,000 empty seats. The district's own summary: "Operating costs exceed revenue."
+And districts cut staff. In July 2025, Sarasota County Superintendent Terry Connor wrote that his district's falling enrollment was "not just a demographic trend." It was also driven by the growth of the Family Empowerment Scholarship, the larger voucher program, which he said was "costing nearly $45 million for the 2025-26 school year." He added that many of the new scholarship students had been in private school or home-schooled. He also cited rising costs and the end of federal pandemic aid, which had paid for 182 jobs. The district cut its central administration by 10 percent and its school staff by 4 percent, he wrote.
 
-To cut those costs, a district closes buildings. In January, Broward's board voted to close six schools. Each closure saves about $1.2 million a year on average, according to district figures reported by WLRN. "We can no longer afford to operate the same number of facilities while serving fewer and fewer students each year," Superintendent Howard Hepburn said in October.
+Broward cut later. Its spending on administration, about 7 percent of school costs, rose about a quarter after inflation over the 10 years to 2024-25, while its own schools lost 13 percent of their students, according to district and Department of Education reports. Board member Jeff Holness said in April that the district "should have progressively reduced the number of staff over many years based upon the continual student decline." In May, the board voted to cut 1,000 jobs, mostly in the district office. About 700 of them were already vacant.
 
-Why not cut administration first? It is a small part of the budget. Administration was about 7 percent of Broward's school costs in 2023-24, and about half of that went to principals' offices, according to the district's report to the state.
-
-But it grew as students left. Over the 10 years to 2024-25, Broward's spending on administration rose about a quarter after inflation, according to Department of Education reports. Over the same years, the district's own schools lost 13 percent of their students.
-
-Board member Jeff Holness said in April that the district "should have progressively reduced the number of staff over many years based upon the continual student decline." In May, the board voted to cut 1,000 jobs, mostly in the district office. Most of those jobs were already vacant.
-
-Ben Scafidi, a Kennesaw State University economist, faulted districts' hiring in a report for a pro-school-choice group. He granted that federal rules raise staffing "to some degree," especially for paperwork. But those rules, he wrote, "cannot explain all the increase."
-
-Supporters of vouchers see districts doing what competition is meant to make them do. "Ultimately, we want parents to be the ones that are driving this by being able to choose the school that's best for them," Gov. Ron DeSantis said in 2024, as the Duval County School Board weighed closing schools. Critics see districts left with the same buildings and less money.
+Supporters of vouchers see districts doing what competition is meant to make them do. "Ultimately, we want parents to be the ones that are driving this by being able to choose the school that's best for them," Gov. Ron DeSantis said in April 2024, as Duval weighed closing schools. District leaders such as Mr. Connor see money "redirected away" from their schools.
 
 On Dec. 15, Broward's board will decide how many more buildings to give up. Whether competition is making Florida's schools better, for the students who leave and for those who stay, is the subject of the next post.
 
@@ -56,19 +48,19 @@ Sources are in the first comment.
 Sources for this post:
 
 1. Broward's closure process, empty seats, budget loss and "Operating costs exceed revenue": Broward County Public Schools, "Redefining Our Schools." https://www.browardschools.com/about-us/redefining-our-schools
-2. Broward enrollment, 2020-21 to 2026-27, including charter schools: Broward County Public Schools, Benchmark Day enrollment memo, Sept. 16, 2026, and Appendix A (Enrollment by Level). [Link to add.] Reported by WLRN, Sept. 22, 2026. https://www.wlrn.org/education/2026-09-22/new-report-shows-12-300-enrollment-decline-for-broward-schools-larger-than-first-day-count
+2. Broward enrollment, 2020-21 to 2025-26, including charter schools: Broward County Public Schools, Benchmark Day enrollment memo, Sept. 16, 2026, and Appendix A (Enrollment by Level). [Link to add.] Reported by WLRN, Sept. 22, 2026. https://www.wlrn.org/education/2026-09-22/new-report-shows-12-300-enrollment-decline-for-broward-schools-larger-than-first-day-count
 3. Children aged 5 to 17 in Broward County: U.S. Census Bureau, county population estimates by age and sex, Vintage 2025 (cc-est2025-agesex-12). [Link to add.]
 4. Broward private school enrollment: Florida Department of Education, private school annual reports, 2023 and 2025. [Link to add.]
 5. Share of private school students with a scholarship: Florida Senate bill analysis, SB 7030 (2025), p. 2 (see post 3).
-6. The district's forecast of 10,800 fewer elementary students: WLRN, April 1, 2026, citing the district's 2026-2031 enrollment projection.
-7. Scholarship amounts: Section 1002.394(12)(a), Florida Statutes. https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.394.html
-8. Where Florida's school dollar goes: National Center for Education Statistics, Digest of Education Statistics, Table 236.75 (2022-23). https://nces.ed.gov/programs/digest/d25/tables/dt25_236.75.asp
-9. The six closures, savings and the superintendent's statement: WLRN, Oct. 6, 2026. https://www.wlrn.org/education/2026-10-06/with-61-000-empty-seats-broward-school-board-again-weighs-which-schools-to-close-or-consolidate
-10. Broward administrative spending, 2023-24: Broward County Public Schools, Educational Funding Accountability Act report. https://www.browardschools.com/cms/lib/FL01803656/Centricity/domain/13072/efaa/Broward2324EFAA.pdf
-11. Administrative spending, 2014-15 and 2024-25: Florida Department of Education, Summary of Administrative Expenditures. https://www.fldoe.org/file/7507/2014-15-EFAA-State-Summary.pdf and https://www.fldoe.org/file/7507/StateCumulativeEFAA2425.pdf. Inflation: U.S. Bureau of Labor Statistics, CPI-U, via the Federal Reserve Bank of St. Louis. https://fred.stlouisfed.org/series/CUUS0000SA0
-12. Holness quote: WLRN, April 21, 2026. https://www.wlrn.org/education/2026-04-21/broward-county-public-school-800-job-cuts
-13. The 1,000 job cuts: WLRN, May 11, 2026. https://www.wlrn.org/education/2026-05-11/broward-school-board-job-cuts-board
-14. Ben Scafidi, "Where Did the Money Go?" Foundation for Florida's Future, July 28, 2026. https://afloridapromise.org/wp-content/uploads/sites/3/2026/07/2026-Where-Did-the-Money-Go.pdf
+6. Scholarship amounts: Section 1002.394(12)(a), Florida Statutes. https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.394.html
+7. Where Florida's school dollar goes: National Center for Education Statistics, Digest of Education Statistics, Table 236.75 (2022-23). https://nces.ed.gov/programs/digest/d25/tables/dt25_236.75.asp
+8. Duval's school mergers: Action News Jax, Nov. 4, 2024. https://www.actionnewsjax.com/news/local/decision-day-duval-co-public-schools/JRIR7QMKM5HBZDAIXXW7GFBVA4/
+9. Broward's six closures, savings and the superintendent's statement: WLRN, Oct. 6, 2026. https://www.wlrn.org/education/2026-10-06/with-61-000-empty-seats-broward-school-board-again-weighs-which-schools-to-close-or-consolidate
+10. Sarasota: Superintendent Terry Connor, "Budget/Finance Community Update," Sarasota County Schools, July 29, 2025, as republished by The Suncoast News. https://thesuncoastnews.com/2025/07/sarasota-county-schools-breaks-down-where-they-stand-and-actions-taken-to-deal-with-the-financial-pressures-they-are-facing/
+11. Broward administrative spending, 2023-24: Broward County Public Schools, Educational Funding Accountability Act report. https://www.browardschools.com/cms/lib/FL01803656/Centricity/domain/13072/efaa/Broward2324EFAA.pdf
+12. Administrative spending, 2014-15 and 2024-25: Florida Department of Education, Summary of Administrative Expenditures. https://www.fldoe.org/file/7507/2014-15-EFAA-State-Summary.pdf and https://www.fldoe.org/file/7507/StateCumulativeEFAA2425.pdf. Inflation: U.S. Bureau of Labor Statistics, CPI-U, via the Federal Reserve Bank of St. Louis. https://fred.stlouisfed.org/series/CUUS0000SA0
+13. Holness quote: WLRN, April 21, 2026. https://www.wlrn.org/education/2026-04-21/broward-county-public-school-800-job-cuts
+14. The 1,000 job cuts: WLRN, May 11, 2026. https://www.wlrn.org/education/2026-05-11/broward-school-board-job-cuts-board
 15. Gov. DeSantis's statement: Action News Jax, April 16, 2024. https://www.actionnewsjax.com/news/local/dcps-continues-school-closure-discussions-desantis-stands-behind-push-amid-declining-enrollments/MWQGG2GERFCAHNJVWZYBDV6SQU/
 
 ---
@@ -79,43 +71,64 @@ Sources for this post:
 |---|---|
 | Board vote scheduled Dec. 15 | District page: "December 15, 2026: School Board final vote" |
 | More than 60,000 empty seats; "more than $430 million less in our budget" | District page: "over 60,000 empty student seats"; "more than $430 million less in our budget." No period stated; see caveat 2 |
-| 12,343 fewer students this fall, counting charters; memo gives no reason | Broward memo, Sept. 16, 2026 (Wanza via Hepburn): "an overall decrease in District and charter schools enrollment of 12,343 students," 236,667 to 224,324. The memo gives no causes (notes) |
 | Charter schools are public schools in Florida | s. 1002.33(1), F.S.: "All charter schools in Florida are public schools" (post 6) |
 | Lost about 24,000 students, or 9 percent, 2020-21 to 2025-26 | District Appendix A, total including charters: 260,715 to 236,667 = -24,048, -9.2%. Includes pre-K |
 | Children aged 5 to 17 fell 1.6 percent | Census V2025 (cc-est2025-agesex-12), Broward, AGE513_TOT + AGE1417_TOT: 299,010 (July 2020) to 294,233 (July 2025), -4,777, -1.598%. YEAR codes per the file layout; confirm in the layout document |
-| Same share: about 4,200; the other 19,900, about five in six | Our arithmetic: 260,715 x 1.598% = 4,165 (17.3% of 24,048). Remainder 19,883 (82.7%), "five in six" = 83.3%. Residual = change in the share of county children in public schools (private, home schooling, accounts). Census July vs district September; public counts include pre-K. Moves in and out of the county are in the population estimate. Stated as "by our calculation" |
+| About five in six of the students lost went to other schooling (4,200 and 19,900 on the image) | Our arithmetic: 260,715 x 1.598% = 4,165 (17.3% of 24,048). Remainder 19,883 (82.7%), "five in six" = 83.3%. Residual = change in the share of county children in public schools (private, home schooling, accounts). Census July vs district September; public counts include pre-K. Moves in and out of the county are in the population estimate. Stated as "by our calculation" |
 | "Since 2023, every child in the state can get one" | Chapter 2023-16, Laws of Florida (HB 1), universal eligibility from 2023-24 (posts 1 and 2) |
 | Broward private schools added about 6,500, 2022-23 to 2024-25 | DOE private school annual reports: 49,314 (2022-23) to 55,798 (2024-25), +6,484. Different years from the 2020-21 to 2025-26 window; the text gives the years |
 | At least six in ten private school students had a scholarship, 2024-25; post 3 | Post 3: SB 7030 analysis, p. 2 (Step Up, March 2025): FES-EO 265,522 + FTC 54,356 = 319,878 of 496,519 private students = 64.4% |
-| Broward's charter enrollment barely changed over those five years | District Appendix A: 48,208 (2020-21) to 48,820 (2025-26). (This fall 46,749; notes) |
-| District expects 10,800 fewer elementary students by 2030-31 | WLRN, April 1, 2026, citing the district's 2026-2031 projection memo (memo not retrieved; caveat 1) |
+| Broward's charter schools barely grew (same five years) | District Appendix A: 48,208 (2020-21) to 48,820 (2025-26). (This fall 46,749; notes) |
 | The formula pays each district for the students it enrolls | s. 1011.62, F.S.: FEFP based on full-time equivalent students |
 | Each general scholarship is worth what the district receives per student | s. 1002.394(12)(a)1, F.S.: "100 percent of the funds per unweighted full-time equivalent" (posts 5 and 6) |
 | A district loses about the same whether a student moves away or leaves with a scholarship | Follows from the two rows above: either way the student drops out of the district's FTE count. "About" because the district's per-student amount varies by program weight; the scholarship is set per unweighted student. House PKA analysis of HB 1, p. 21 (post 5): a switching student "is already funded in the FEFP" |
-| During the year, districts are paid on a forecast; when more students use scholarships, scholarships are paid in full and districts cut | Post 5 text and table. s. 1011.62(15)(a), F.S.: if state FEFP funds "are not sufficient to pay the state requirement in full, the department shall prorate the available state funds to each district." CS/SB 318 analysis, p. 21: "Under current law, only school district FEFP funding is prorated, FES scholarship awards are not impacted." Same rule as posts 5 and 6 |
-| 2024-25: $47 million held back until November 2025; auditor general | Auditor General Report 2026-046: "the 24th and final FEFP payment to school districts was reduced by $47 million" (p. 16); "released $47,117,395 to school districts and special districts on November 6, 2025" (note 26, p. 17). Same as posts 5 and 6 |
-| 2026-27 only: reserve money for districts below forecast, 25 percent of the base amount per missing student | s. 1011.62(19)(a)3 (as amended by ch. 2026-233, re-read 3 Dec via the statute page): district weighted FTE below the number in the General Appropriations Act; (19)(c)3: "Multiply 25 percent of the difference ... by the comparable wage factor," the small district factor and the base student allocation. Ch. 2026-233, s. 5: the amendments "expire July 1, 2027." "Per missing student" simplifies weighted FTE. Consistent with post 5, which describes the other trigger in the same subsection, (19)(a)1 (scholarship students above forecast), and the $250 million minimum balance, (19)(f). (19)(d) adds the two amounts |
 | 22 percent on buildings, 2022-23 | NCES Table 236.75, Florida, per pupil: total $14,290; operation and maintenance $1,433 + capital outlay $1,483 + interest $206 = $3,122 (21.8%). Includes federal pandemic aid |
 | "Operating costs exceed revenue" | District page: "Costing > Revenue. Operating costs exceed revenue." |
+| Duval, Nov. 2024: board in Jacksonville voted to merge three elementary schools into nearby ones in 2025-26; long-term plan schedules more mergers | Action News Jax, "Decision day for Duval Co. Public Schools," Nov. 4, 2024 (updated with votes): Annie R. Morgan into Biltmore (unanimous), Susie Tolbert into S. P. Livingston (6-1), Kings Trail into Beauclerc (unanimous), all for 2025-26; Don Brewer approved but delayed to 2026-27; Carver and Payne deferred. The plan lists further consolidations for 2026-27 through 2034. News report; board minutes not yet retrieved (caveat 4) |
 | Voted in January to close six schools | Local 10, Jan. 23, 2026; WLRN, Oct. 6, 2026: "six schools the board voted to close last year" |
 | About $1.2 million a year each, on average | WLRN, Sept. 22 and Oct. 6, 2026: "save an average of $1.2 million each"; also "$10 million collectively," which does not match 6 x $1.2M = $7.2M. Post uses the per-school figure. Caveat 1 |
 | Hepburn quote, October | WLRN, Oct. 6, 2026: "We can no longer afford to operate the same number of facilities while serving fewer and fewer students each year." |
-| Administration about 7 percent of K-12 costs, 2023-24; about half principals' offices | Broward EFAA 2023-24: administration $176,171,520; instructional support $2,403,776,941; 176,171,520 / 2,579,948,461 = 6.8%. School administration $98,069,967 of $184,706,298 administration subtotal = 53% |
+| Sarasota, July 2025: Supt. Terry Connor wrote that falling enrollment was "not just a demographic trend" and was also driven by the scholarship's growth | Sarasota County Schools, "Budget/Finance Community Update," July 29, 2025, republished by The Suncoast News ("Via Sarasota County Schools"): "This enrollment drop is not just a demographic trend—it's also being driven by the expansion of the Florida Empowerment Scholarships." The district says "Florida Empowerment"; the program is the Family Empowerment Scholarship, which the same statement names elsewhere. Read through a text tool; check word for word against the district's own page (caveat 4) |
+| "costing nearly $45 million for the 2025-26 school year" | Same statement: "every time a student leaves our district and uses one of these scholarships, funding is redirected away from Sarasota County Schools—costing nearly $45 million for the 2025-26 school year." The district's figure; not checked against the FEFP calculation for Sarasota. Post 5 explains that Family Empowerment is paid through the formula, so it appears in each district's calculation |
+| Many new scholarship students had been in private school or home-schooled | Same statement: "Many of the new students utilizing the Family Empowerment Scholarship are private or homeschool students." Consistent with post 5 (69 percent of new voucher students in fall 2023 had been in private school, Step Up) |
+| Also cited rising costs and the end of federal pandemic aid, which had paid for 182 jobs | Same statement: federal ESSER funds had supported "182 positions"; "Given the flat or declining enrollment, inflationary cost increases, and revenue diversions." Also: medical premiums up 11 percent, utilities up almost 20 percent (research memo) |
+| Cut central administration 10 percent, school staff 4 percent | Same statement: "District-level administration has been reduced by 10%." "School-based reductions for instructional, classified, and administrative staff have been 4%." District's own figures, not audited |
+| "redirected away" (closing line) | Same statement, as above |
+| Administration about 7 percent of school costs (2023-24) | Broward EFAA 2023-24: administration $176,171,520; instructional support $2,403,776,941; 176,171,520 / 2,579,948,461 = 6.8%. School administration $98,069,967 of $184,706,298 administration subtotal = 53% |
 | Administration up about a quarter after inflation, 2014-15 to 2024-25; district-run schools lost 13 percent | FLDOE EFAA summaries, Broward, all funds: $98,141,742 (2014-15) to $163,340,384 (2024-25), +66.4% nominal. CPI-U (FRED CUUS0000SA0, checked 3 Dec): school year 2014-15 = (237.088 + 236.265)/2 = 236.68; 2024-25 = (315.233 + 320.229)/2 = 317.73; +34.2%. 1.664 / 1.342 = 1.240: +24%, "about a quarter." UFTE 220,702.68 to 191,368.04, -13.3% (district-run; excludes charter and voucher students) |
 | Holness quote, April | WLRN, April 21, 2026: "We should have progressively reduced the number of staff over many years based upon the continual student decline." |
-| May: board voted to cut 1,000 jobs, mostly district office roles and vacancies | WLRN, May 11, 2026: approved 7-2; "The re-organization of roles is mostly focused on district administrative staff and vacant positions"; "300 roles are currently occupied and about 700 are vacant" |
-| Scafidi: Kennesaw State economist; report for a pro-school-choice group faulted hiring; "to some degree"; "cannot explain all the increase" | Report cover: "Ben Scafidi \| Kennesaw State University." Re-read 3 Dec: "to some degree, federal mandates require districts to have staffing levels higher than districts may wish them to be—especially in filling out compliance paperwork. However, federal mandates cannot explain all the increase in hiring outside the classroom, as these 15 districts were able to increase real teacher salaries." Publisher: Foundation for Florida's Future (ExcelinEd affiliate). Disclaimer: views his own |
-| DeSantis quote, 2024, as Duval weighed closures | Action News Jax, April 16, 2024: "Ultimately, we want parents to be the ones that are driving this by being able to choose the school that's best for them." News report; no transcript found |
-| "Critics see districts left with the same buildings and less money" | Short closing summary allowed after named voices. No named critic in this draft; see gaps in editor's notes |
+| May: board voted to cut 1,000 jobs, mostly in the district office; about 700 already vacant | WLRN, May 11, 2026: approved 7-2; "The re-organization of roles is mostly focused on district administrative staff and vacant positions"; "300 roles are currently occupied and about 700 are vacant" |
+| DeSantis quote, April 2024, as Duval weighed closures | Action News Jax, April 16, 2024: "Ultimately, we want parents to be the ones that are driving this by being able to choose the school that's best for them." News report; no transcript found |
 
 **Caveats:**
-1. The six-closure savings and the 10,800 forecast come from WLRN's reporting of district documents. Find the closure memo and the 2026-2031 projection memo before posting.
+1. The six-closure savings come from WLRN's reporting of district documents. Find the closure memo before posting.
 2. "$430 million less" has no stated period on the district page. The FAQ on the same page says "over $500 million in state funding" over 10 years. The post quotes the district page and gives no period.
 3. Links for the district memo and Appendix A, the Census file and the DOE private school reports are still to add to the first comment.
+4. New in draft 7: the Sarasota statement was read through a text tool on the republished copy (the district's own page could not be reached from here), so its quotes must be checked word for word against the district's site before posting. The Duval mergers come from a news report; the board's minutes for Nov. 4, 2024 would be the primary record.
+
+**Rows that now support the notes, not the text:**
+
+| Claim (now in the notes) | Source and what it says |
+|---|---|
+| 12,343 fewer students this fall, counting charters; memo gives no reason | Broward memo, Sept. 16, 2026 (Wanza via Hepburn): "an overall decrease in District and charter schools enrollment of 12,343 students," 236,667 to 224,324. The memo gives no causes (notes) |
+| District expects 10,800 fewer elementary students by 2030-31 | WLRN, April 1, 2026, citing the district's 2026-2031 projection memo (memo not retrieved; caveat 1) |
+| During the year, districts are paid on a forecast; when more students use scholarships, scholarships are paid in full and districts cut | Post 5 text and table. s. 1011.62(15)(a), F.S.: if state FEFP funds "are not sufficient to pay the state requirement in full, the department shall prorate the available state funds to each district." CS/SB 318 analysis, p. 21: "Under current law, only school district FEFP funding is prorated, FES scholarship awards are not impacted." Same rule as posts 5 and 6 |
+| 2024-25: $47 million held back until November 2025; auditor general | Auditor General Report 2026-046: "the 24th and final FEFP payment to school districts was reduced by $47 million" (p. 16); "released $47,117,395 to school districts and special districts on November 6, 2025" (note 26, p. 17). Same as posts 5 and 6 |
+| 2026-27 only: reserve money for districts below forecast, 25 percent of the base amount per missing student | s. 1011.62(19)(a)3 (as amended by ch. 2026-233, re-read 3 Dec via the statute page): district weighted FTE below the number in the General Appropriations Act; (19)(c)3: "Multiply 25 percent of the difference ... by the comparable wage factor," the small district factor and the base student allocation. Ch. 2026-233, s. 5: the amendments "expire July 1, 2027." "Per missing student" simplifies weighted FTE. Consistent with post 5, which describes the other trigger in the same subsection, (19)(a)1 (scholarship students above forecast), and the $250 million minimum balance, (19)(f). (19)(d) adds the two amounts |
+| Scafidi: Kennesaw State economist; report for a pro-school-choice group faulted hiring; "to some degree"; "cannot explain all the increase" | Report cover: "Ben Scafidi \| Kennesaw State University." Re-read 3 Dec: "to some degree, federal mandates require districts to have staffing levels higher than districts may wish them to be—especially in filling out compliance paperwork. However, federal mandates cannot explain all the increase in hiring outside the classroom, as these 15 districts were able to increase real teacher salaries." Publisher: Foundation for Florida's Future (ExcelinEd affiliate). Disclaimer: views his own |
 
 ---
 
 ## Notes: details kept out of the main text
+
+- **Cut in draft 7.**
+  - This fall's drop: "This fall, Broward's public schools enrolled 12,343 fewer students than a year earlier, according to a district memo. That count includes charter schools, which are public schools in Florida. The memo gives no reason for the drop." Cut to keep the enrollment evidence to one five-year comparison. The definition of charter schools as public schools now sits in "including charter schools."
+  - The forecast: "The district expects 10,800 fewer elementary students by 2030-31, according to its enrollment forecast as reported by WLRN." It is about falling birth rates, not vouchers, and its source was a news report of a memo we had not retrieved.
+  - The "4,200" counterfactual: the text now gives only "about five in six"; the arithmetic is in the fact-check table and on the image.
+  - Ben Scafidi (Kennesaw State, report for Foundation for Florida's Future, July 2026): federal rules raise staffing "to some degree" but "cannot explain all the increase." Cut because Holness, a Broward board member, makes the same point from inside the district, and the post's subject is now what districts do, not why administration grew. Use in replies if a commenter blames mandates.
+  - "About half of administration was principals' offices" (Broward EFAA 2023-24: $98.1 million of $184.7 million).
+- **Sarasota details not used.** The same July 2025 statement says nearly 250 students "have been counted twice," once in private or home school and once in the district, leaving a shortfall of about $2.5 million; that the Department of Education projected a decline of about 300 district students for 2025-26; that a change in how students with disabilities and English learners are weighted cost about 200 weighted students; that state funding rose 1.3 percent, mostly earmarked for teacher pay; and that teachers and staff are "surplussed" after the fifth-day count when a school enrolls fewer students than expected. Positions listed as eliminated: about 20 administrative, 70 support and 42 instructional (our count from the list; check). Sarasota's district-run enrollment rose 6 percent over the 10 years to 2024-25 (research memo, EFAA), so its pressure is newer than Broward's.
+- **Sarasota fund-flow file.** data/sarasota_district_fund_flows.csv is still unsourced and still not used. Its "Administration" line ($58.3 million in FY2025) does not match the state's EFAA figure ($41.3 million); see the research memo.
 
 - **Cut in draft 6 (RJ: "not sure we need this paragraph"): the in-year shortfall rule.** Draft 5's text: "The timing adds a risk for districts, not for scholarships. During the year, the state pays districts on a forecast of how many students will use scholarships. When more do, scholarships are paid in full and districts are cut. In 2024-25, the state held back $47 million from districts' last payment until November 2025, according to the state's auditor general. For 2026-27 only, state law also sends some reserve money to districts that enroll fewer students than forecast: 25 percent of the formula's base amount for each missing student." Posts 5 and 6 already cover the rule; the fact-check rows for it are kept below. Sources: CS/SB 318 analysis, p. 21; Auditor General Report 2026-046, pp. 16-17; s. 1011.62(15) and (19), F.S.
 - **Moved out of the text in draft 5.**
@@ -142,7 +155,22 @@ Sources for this post:
 
 ---
 
+---
+
 ## Editor's notes
+
+**Draft 7 (10 Dec 2026, RJ: "Let's tighten post 7. The focus should be on practical consequences of vouchers onto school districts with some examples."):**
+- New order, in plain steps: the Dec. 15 vote (opening); how money follows the student; how much of Broward's loss is families choosing other schools; then three consequences, each with an example: costs that don't shrink (Broward's own summary), closed schools (Duval 2024, Broward 2026), cut staff (Sarasota 2025, Broward 2026); then both sides; then back to Dec. 15.
+- The money paragraph now comes second, right after the opening, so the reader knows why enrollment matters before reading the enrollment numbers.
+- New examples: Duval's November 2024 vote to merge three elementary schools; Sarasota's July 2025 budget statement, in which the superintendent ties falling enrollment partly to the scholarship and gives the district's own figure of nearly $45 million for 2025-26. For fairness, the same paragraph gives his own caveat that many new scholarship students came from private school or home schooling, and the other causes he named (rising costs, the end of federal pandemic aid).
+- The critics' side now has a named voice (Supt. Connor's "redirected away"), which fills gap 1 from draft 5. It is a district leader's statement, not an advocacy group's.
+- Cut to the notes: this fall's 12,343 drop, the 10,800 forecast, the 4,200 counterfactual sentence, Scafidi, and the principals' offices detail. The administration section went from four paragraphs to one.
+- Headline changed from "Fewer Children, or Families Choosing Other Schools?" to "Empty Seats, Closed Schools: What Vouchers Mean for a School District," to match the new focus. The old headline's question is now answered in one paragraph.
+- Sources: removed WLRN April 1 (forecast) and Scafidi; added Action News Jax Nov. 4, 2024 (Duval) and the Sarasota statement. Renumbered.
+- Fair-measure check: six closures at about $1.2 million each is about $7 million a year, against the "$430 million less" the district cites. The text does not set the two side by side, so no scale line is needed; noted in case RJ wants to make that point.
+- About 690 words of post text, down from about 740.
+- Image unchanged. It shows the Broward split (24,000 lost; about 4,200 from fewer children, about 19,900 from other schooling); the text still gives the 24,000, 9 percent, 1.6 percent, 6,500 and five-in-six figures. The 4,200 now appears only on the image and in the table. An image built around the three consequences is an option if RJ prefers.
+- For RJ: (1) keep the Sarasota double-count example ($2.5 million, about 250 students), now in the notes? It is concrete but rests on the district's claim alone. (2) Restore Scafidi if the administration point needs an outside voice.
 
 **Draft 6 (4 Dec 2026, RJ's comments on draft 5):**
 - RJ: "not sure we need this paragraph" (the in-year shortfall and the 2026-27 reserve). Cut, with its text and sources moved to the notes. Posts 5 and 6 already explain that scholarships are paid first when the money runs short, so leaving it out contradicts nothing. Removed three sources from the first comment (Senate analysis, auditor general, s. 1011.62) and renumbered.
