@@ -9,7 +9,7 @@ updated: 2026-12-10
 
 # Post 7 of 12: What it means for a school district
 
-Draft 8, 10 Dec 2026. RJ's comments on draft 7: a scholarship for a child already in private school does not cut what the district gets, and the post should not imply it; and the links between paragraphs needed to be spelled out. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png) (unchanged; its numbers still match the text).
+Draft 9, 10 Dec 2026. Wording only, at RJ's request: "keep the sentences clear and simple." Facts, examples, quotes and order are unchanged from draft 8. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png) (unchanged).
 
 ---
 
@@ -19,25 +19,27 @@ Florida vouchers, 7 of 12
 
 Empty Seats, Closed Schools: What Vouchers Mean for a School District
 
-On Dec. 15, the Broward County School Board is scheduled to vote on which schools to close next year. The district says it has more than 60,000 empty seats. It also says that, as enrollment has fallen, it has "more than $430 million less in our budget."
+On Dec. 15, the Broward County School Board is scheduled to vote on which schools to close next year. The district says it has more than 60,000 empty seats. It also says that as enrollment has fallen, it has "more than $430 million less in our budget."
 
-The money follows the students. Florida's school funding formula pays each district for the students it enrolls. Each general scholarship, as Florida calls a voucher, is worth what the district receives per student, as the fifth post described. So a district loses about the same amount whether a student moves away or leaves with a scholarship. A child who was already in private school is different. That child was never in the district's count, so a scholarship for that child does not reduce what the district gets for its own students. It is new spending from the state's share of the formula, as the fifth post described.
+The money follows the students. Florida's school funding formula pays each district for each student it enrolls. Florida calls its vouchers scholarships. A general scholarship is worth what the district gets per student, as the fifth post described. So a district loses about the same amount when a student moves away as when a student leaves with a scholarship.
 
-In Broward, most of the students who left did not move away. From 2020-21 to 2025-26, the county's public schools, including charter schools, lost about 24,000 students, or 9 percent, according to district counts. Over the same years, the number of children aged 5 to 17 in the county fell only 1.6 percent, according to Census Bureau estimates. By our calculation from those records, about five in six of the students lost went to other kinds of schooling.
+A child who was already in private school is different. The district never counted that child. So the child's scholarship does not reduce what the district gets for its own students. That scholarship is new spending from the state's share of the formula.
 
-The records do not say how many used a scholarship. Since 2023, every child in Florida can get one. Broward's private schools added about 6,500 students from 2022-23 to 2024-25, according to the Department of Education. Statewide, at least six in ten private school students had a scholarship in 2024-25, as the third post reported. Broward's charter schools barely grew.
+In Broward, most of the students who left did not move away. From 2020-21 to 2025-26, the county's public schools lost about 24,000 students, or 9 percent, according to district counts. That count includes charter schools. Over the same years, the number of children aged 5 to 17 in the county fell only 1.6 percent, according to Census Bureau estimates. By our calculation from those records, about five in six of the students who left went to other kinds of schooling.
 
-When students leave, a district loses their money but keeps the buildings they left. Statewide, about 22 percent of district spending in 2022-23 went to buildings, including construction and debt, according to the National Center for Education Statistics. That is why Broward's 60,000 empty seats matter: the district gets no money for them but still pays to run the schools they are in. Its own summary: "Operating costs exceed revenue."
+The records do not say how many of them used a scholarship. Since 2023, every child in Florida can get one. Broward's private schools added about 6,500 students from 2022-23 to 2024-25, according to the Department of Education. Statewide, at least six in ten private school students had a scholarship in 2024-25, as the third post reported. Broward's charter schools barely grew.
 
-To stop paying for empty seats, districts close schools and send the students to others nearby. In November 2024, the Duval County School Board in Jacksonville voted to merge three elementary schools into nearby ones in 2025-26, under a long-term plan that schedules more mergers, according to Action News Jax. In January 2026, Broward's board voted to close six schools. Each closure saves about $1.2 million a year on average, according to district figures reported by WLRN. "We can no longer afford to operate the same number of facilities while serving fewer and fewer students each year," Broward Superintendent Howard Hepburn said in October.
+When students leave, the district loses their money but keeps their buildings. Statewide, about 22 percent of district spending in 2022-23 went to buildings, including construction and debt, according to the National Center for Education Statistics. That is why Broward's 60,000 empty seats matter. The district gets no money for them, but it still pays to run the schools they are in. In the district's own words: "Operating costs exceed revenue."
 
-Fewer students also need fewer staff. In Sarasota County, when a school enrolls fewer students than expected, "some teachers and staff are surplussed and placed where enrollment is higher," Superintendent Terry Connor wrote in July 2025. He wrote that the district's falling enrollment was "not just a demographic trend" but was also driven by the growth of the Family Empowerment Scholarship, the larger voucher program. He also cited rising costs and the end of federal pandemic aid, which had paid for 182 jobs. The district cut its central administration by 10 percent and its school staff by 4 percent, he wrote.
+To stop paying for empty seats, districts close schools and move the students to schools nearby. In November 2024, the school board in Duval County, which includes Jacksonville, voted to merge three elementary schools into nearby schools in 2025-26. Its long-term plan calls for more mergers, according to Action News Jax. In January 2026, Broward's board voted to close six schools. Each closure saves about $1.2 million a year on average, according to district figures reported by WLRN. "We can no longer afford to operate the same number of facilities while serving fewer and fewer students each year," Broward Superintendent Howard Hepburn said in October.
 
-Broward was slower to cut its central staff. Its spending on administration, about 7 percent of school costs, rose about a quarter after inflation over the 10 years to 2024-25, while its own schools lost 13 percent of their students, according to district and Department of Education reports. Board member Jeff Holness said in April that the district "should have progressively reduced the number of staff over many years based upon the continual student decline." In May, the board voted to cut 1,000 jobs, mostly in the district office. About 700 of them were already vacant.
+Fewer students also need fewer staff. In Sarasota County, when a school enrolls fewer students than expected, "some teachers and staff are surplussed and placed where enrollment is higher," Superintendent Terry Connor wrote in July 2025. He wrote that falling enrollment was "not just a demographic trend." The growth of the Family Empowerment Scholarship, the larger voucher program, was also a cause. He also named rising costs and the end of federal pandemic aid, which had paid for 182 jobs. The district cut its central administration by 10 percent and its school staff by 4 percent, he wrote.
 
-Supporters of vouchers see districts doing what competition is meant to make them do. "Ultimately, we want parents to be the ones that are driving this by being able to choose the school that's best for them," Gov. Ron DeSantis said in April 2024, as Duval weighed closing schools. District leaders such as Mr. Connor see funding "redirected away" each time a student leaves with a scholarship.
+Broward was slower to cut its central staff. Administration was about 7 percent of the district's school costs in 2023-24. Over the 10 years to 2024-25, Broward's spending on it rose about a quarter after inflation. Over the same years, its own schools lost 13 percent of their students. Those figures come from district and Department of Education reports. Board member Jeff Holness said in April that the district "should have progressively reduced the number of staff over many years based upon the continual student decline." In May, the board voted to cut 1,000 jobs, mostly in the district office. About 700 of those jobs were already empty.
 
-On Dec. 15, Broward's board will decide how many more buildings to give up. Whether competition is making Florida's schools better, for the students who leave and for those who stay, is the subject of the next post.
+Supporters of vouchers say districts are doing what competition should make them do. "Ultimately, we want parents to be the ones that are driving this by being able to choose the school that's best for them," Gov. Ron DeSantis said in April 2024, as Duval weighed closing schools. District leaders such as Mr. Connor say funding is "redirected away" each time a student leaves with a scholarship.
+
+On Dec. 15, Broward's board will decide how many more buildings to give up. The next post asks whether competition is making Florida's schools better, both for the students who leave and for those who stay.
 
 Sources are in the first comment.
 
@@ -162,6 +164,16 @@ Sources for this post:
 ---
 
 ## Editor's notes
+
+**Draft 9 (10 Dec 2026, RJ: "I think the material and flow are great now. Just the wording could be improved: keep the sentences clear and simple."):**
+- Wording only. No fact, figure, quote, source or paragraph order changed.
+- Long sentences split, with one idea each. Examples: the charter-school clause is now its own sentence; the Duval sentence is two; Broward's administration figures are three short sentences, with the source in a fourth.
+- The private-school point is now its own short paragraph, and the repeated "as the fifth post described" is gone.
+- "Florida calls its vouchers scholarships" now stands alone instead of sitting inside another sentence.
+- Plainer words: "keeps their buildings," "move the students to schools nearby," "already empty" (for "vacant"), "named" (for "cited"). "Duval County School Board in Jacksonville" is now "the school board in Duval County, which includes Jacksonville."
+- Closing sentence now asks the next post's question directly.
+- Fact-check rows unchanged; wording in the claim column still matches.
+- About 795 words, up from about 785, because some long sentences became two.
 
 **Draft 8 (10 Dec 2026, RJ on draft 7: "when a kid already in private school gets a scholarship, does that decrease the amount of money going to public schools? The post seems to imply it"; and the transitions, e.g. "So districts close schools" implies a link that isn't clear):**
 - The answer to RJ's question is no, not directly. A child already in private school was never in the district's count. When that child takes a Family Empowerment scholarship, the child is added to the district's count and the same amount is deducted, so the money for the district's own students does not change. The scholarship is new state spending from the state's share of the formula. The indirect effects are in posts 5 and 6: it comes from the same budget lawmakers use for districts, and when scholarships exceed the forecast, districts are cut during the year.
