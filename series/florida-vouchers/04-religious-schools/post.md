@@ -4,12 +4,12 @@ series: florida-vouchers
 number: 4
 status: draft
 image: image.png
-updated: 2026-12-10
+updated: 2026-11-03
 ---
 
 # Post 4 of 12: Religious schools
 
-Draft 5, 10 Dec 2026. Adds a 2017 survey of why Tax Credit families chose their schools, at RJ's request. Draft 3, 3 Nov 2026: editor's review. Parts: the post text, the first comment (sources), the fact-check table, the notes (details kept out of the main text), and the editor's notes. Image: [image.png](image.png).
+Draft 3, 3 Nov 2026. Editor's review: chronology, one claim moved to the notes, closing wording. Parts: the post text, the first comment (sources), the fact-check table, the notes (details kept out of the main text), and the editor's notes. Image: [image.png](image.png).
 
 ---
 
@@ -39,8 +39,6 @@ Through all of this, the share stayed about the same: 83 percent of Tax Credit s
 
 The state has not published the share since then. Step Up says 82 percent of its students on general scholarships attend religious schools. Nationally, 76 percent of all private school students attend religious schools, according to federal data. No record gives that figure for Florida, so we cannot say whether voucher students are more likely than other private school students to choose a religious school.
 
-Families say religion is the point. In 2017, EdChoice, a group that promotes school choice, surveyed about 14,750 families who had applied for a Tax Credit scholarship. Asked for their top three reasons for choosing a school, 66 in 100 named a religious environment or religious instruction, the most common answer, and 52 in 100 named the teaching of morals, character and values. Academic reputation came fourth, named by 34 in 100. The survey was not a random sample, and it predates the universal program.
-
 Supporters see parents choosing schools they trust, and a U.S. Constitution that does not let the state shut religious schools out. Critics see public money paying for religious education, which they say Florida's Constitution was meant to prevent.
 
 In 2005-06, 81 percent of about 14,000 Tax Credit students attended religious schools. In 2022-23, 81 percent of about 100,000 did. Since then, the number of voucher students of all kinds has nearly doubled, and the state no longer reports the share. The next post asks what vouchers cost the state.
@@ -63,9 +61,8 @@ Sources for this post:
 8. Montana ruling: Espinoza v. Montana Department of Revenue, U.S. Supreme Court, June 30, 2020. https://www.law.cornell.edu/supremecourt/text/18-1195
 9. Maine ruling and the quotes: Carson v. Makin, U.S. Supreme Court, June 21, 2022, majority p. 15; Sotomayor dissent p. 1. https://www.supremecourt.gov/opinions/21pdf/20-1088_dbfi.pdf
 10. Step Up's figures: Step Up For Students, income-based scholarship research page (https://www.stepupforstudents.org/research-and-reports/income-based/), and "By the numbers: An analysis of religious school enrollment," Nov. 16, 2022 (http://nextstepsblog.org/2022/11/by-the-numbers-an-analysis-of-religious-school-enrollment/).
-11. Why families chose their schools: Jason Bedrick and Lindsey Burke, "Surveying Florida Scholarship Families," EdChoice, October 2018, pp. 7-8 and 20. https://www.edchoice.org/wp-content/uploads/2018/10/2018-10-Surveying-Florida-Scholarship-Families-byJason-Bedrick-and-Lindsey-Burke.pdf
-12. National share: NCES, "Characteristics of Private Schools in the United States: Results From the 2023-24 Private School Universe Survey," Table C-2. https://ies.ed.gov/nces/2026/05/characteristics-private-schools-united-states-results-2023-24-private-school-universe-survey
-13. Florida private school reports with no religious breakdown: Florida Department of Education, "Florida's Private Schools, 2024-25 School Year Annual Report." https://www.fldoe.org/core/fileparse.php/7562/urlt/PS-AnnualReport2025.pdf
+11. National share: NCES, "Characteristics of Private Schools in the United States: Results From the 2023-24 Private School Universe Survey," Table C-2. https://ies.ed.gov/nces/2026/05/characteristics-private-schools-united-states-results-2023-24-private-school-universe-survey
+12. Florida private school reports with no religious breakdown: Florida Department of Education, "Florida's Private Schools, 2024-25 School Year Annual Report." https://www.fldoe.org/core/fileparse.php/7562/urlt/PS-AnnualReport2025.pdf
 
 ---
 
@@ -95,9 +92,6 @@ Sources for this post:
 | No public record gives the share for all Florida private school students | DOE private school annual reports (no religious data); NCES publishes religious orientation only for the nation, not by state (PSS 2021-22 and 2023-24 table lists checked) |
 | 2022-23: about 100,000 Tax Credit students | Auditor General 2026-046, Table 4: 100,025; DOE June 2023: 101,242 duplicated, 100,025 unique |
 | "The number of scholarship students of all kinds has nearly doubled" | Auditor General 2026-046, Tables 2-4: 266,703 scholarship students of all kinds in 2022-23, 497,284 in 2024-25; 497,284 / 266,703 = 1.86 |
-| 2017 EdChoice survey of about 14,750 Tax Credit applicant families | Bedrick and Burke, EdChoice, Oct. 2018, pp. 7-8, 27: emailed by Hanover Research to 66,469 addresses supplied by Step Up; fielded July 5 to Aug. 17, 2017; 14,752 usable responses (22.2 percent). EdChoice promotes school choice; cited for what its survey found |
-| Top three reasons: religious environment/instruction 66 in 100; morals, character and values 52; academic reputation fourth at 34 | Figure 9, p. 20: religious environment/instruction 66%; morals/character/values instruction 52%; safe environment 36%; academic reputation 34%; small classes 31% ... standardized test scores 4% (12th of 13). Parents named up to three. (The p. 18 text gives 39% for safe environment; Figure 9 and p. 2 give 36%) |
-| Not a random sample; predates the universal program | P. 7: no demographic weighting; sample not probability-based; "We understand that there are limitations to the methods for the survey analyzed in this report." Fielded 2017; universal eligibility began July 2023 |
 
 **Caveats:**
 - The appeals court's 2004 opinion itself was not retrieved; the post relies on the Senate's 2006 legal analysis of it.
@@ -107,6 +101,8 @@ Sources for this post:
 ---
 
 ## Notes: details kept out of the main text
+
+- **Why families chose their schools (added 10 Dec 2026; for post 12).** In 2017, EdChoice, which promotes school choice, surveyed Tax Credit applicant families (14,752 usable responses; not a random sample). Asked for their top three reasons, 66 in 100 named a religious environment or instruction, 52 in 100 morals, character and values, 36 a safe environment, 34 academic reputation; 4 in 100 named test scores, 12th of 13 (Bedrick and Burke, "Surveying Florida Scholarship Families," Oct. 2018, pp. 7-8, 20). RJ placed it in post 12 (exit or voice) rather than here.
 
 - **Full Tax Credit series (DOE quarterly reports).** Students at religious schools: 81.0% (2005-06), 83.4% (2009-10), 82.5% (2012-13), 81.8% (2015-16), 82.6% (2019-20), 81.3% (2022-23). Schools that were religious: 79.1%, 79.2%, 73.2%, 69.2%, 65.8%, 64.9%. Participating schools: 895, 1,033, 1,338, 1,602, 1,870, 2,083.
 - **Secular schools (cut from the post in the 2 Nov edit).** More secular schools joined over time: religious schools fell from 79.1 percent of participating schools in 2005-06 (708 of 895) to 64.9 percent in 2022-23 (1,351 of 2,083), while the student share stayed near 81 percent. In 2022-23 secular schools were 35.1 percent of schools (732) but enrolled 18.7 percent of students (18,951). Average scholarship students per school: religious 82,291 / 1,351 = 60.9; secular 18,951 / 732 = 25.9 (duplicated counts). Source: DOE quarterly reports, June 2006 p. 4 and June 2023 p. 5. Useful if a commenter says the program mostly created new religious schools.
@@ -125,11 +121,6 @@ Sources for this post:
 ---
 
 ## Editor's notes
-
-**Draft 5 (10 Dec 2026, RJ: the survey's top reasons "should end up somewhere: parents chose to take their kids out of public schools for religious reasons (not academic)"):**
-- Added one paragraph on the 2017 EdChoice survey before the supporters/critics summary: religion and values were named most often; academic reputation fourth.
-- Wording kept narrower than RJ's summary in two ways. The survey covered families who applied for a Tax Credit scholarship in 2017, not only families leaving public schools. And academics did matter to a third of parents, so the post says religion came first rather than that academics did not count.
-- Post 8 points back here and adds that test scores came 12th of 13.
 
 **Draft 4 (4 Nov, RJ: simpler language and grammar, shorter):**
 - Shorter sentences and plainer words throughout; about 640 words, down from about 770.
