@@ -9,7 +9,7 @@ updated: 2026-12-10
 
 # Post 8 of 12: Results, for voucher students and for the public schools they leave
 
-Draft 6, 10 Dec 2026. Testing covered more fully (which tests, what a national test shows, why schools choose them, what parents rank highest), and the testing material moved here from post 9, at RJ's request. Draft 5, 5 Dec 2026: corrects "different tests" (RJ asked: not FAST?). Draft 4, 4 Dec 2026: Leads with what Florida's law requires and what its reports do and don't show, and separates "not shown to work" from "shown to fail," at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
+Draft 7, 10 Dec 2026. Simplified, at RJ's request ("too much in the weeds"); diff against draft 6 in the project files. Draft 6, 10 Dec 2026: testing covered more fully (which tests, what a national test shows, why schools choose them, what parents rank highest), and the testing material moved here from post 9, at RJ's request. Draft 5, 5 Dec 2026: corrects "different tests" (RJ asked: not FAST?). Draft 4, 4 Dec 2026: Leads with what Florida's law requires and what its reports do and don't show, and separates "not shown to work" from "shown to fail," at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
 
 ---
 
@@ -19,31 +19,25 @@ Florida vouchers, 8 of 12
 
 Do Florida's Vouchers Help Students Learn?
 
-After 25 years, and $4 billion in 2024-25 alone, Florida cannot say whether its vouchers help students learn more than they would have in public school. The few studies that tried were done when vouchers were for low-income children.
+After 25 years, and $4 billion in 2024-25 alone, Florida cannot say whether its vouchers help students learn more than they would have in public school. The few studies that tried looked at years when vouchers were for low-income children.
 
-Florida requires voucher students in grades 3 to 10 to take a test each year. (Florida calls its vouchers scholarships.) A state university, paid up to $250,000 a year, reports on the scores. By law, the report must include, "to the extent possible," a comparison with similar public school students, using data the Department of Education supplies.
+Florida calls its vouchers scholarships. Each year, voucher students in grades 3 to 10 take a test, and a state university reports on the scores. State law says the report should compare them with similar public school students "to the extent possible." The reports we checked, from 2015 to 2025, did not.
 
-The reports we checked, from 2015 to 2025, did not make that comparison. Public school students take the state test, now called FAST. Each private school picks its test: one from a state list of national tests, such as the Iowa, Stanford or TerraNova, or, if it asks, FAST. The reports do not say how many picked FAST. A national test shows how a student ranks against a sample of students across the country, not against Florida's public school students. Because the tests differ, "such a comparison may not be valid," Florida State University researchers wrote in June 2025. The reports do give results for each private school with at least 30 tested students.
+The reason they give is the tests. Public school students take the state's test. Private schools can pick a national test instead, such as the Iowa or the Stanford, and the reports do not say how many pick the state's. Because the tests differ, "such a comparison may not be valid," the university's researchers wrote in June 2025. Private school leaders have said they prefer national tests. In 2019, Howard Burke, who leads an association of Christian schools, called the state's exams "poor."
 
-The state's first evaluator faced the same problem. Economist David N. Figlio, then at the University of Florida, translated scores using students who had taken both kinds of test, and called the results "still just estimates." In a 2011 report, from years when only low-income children could get a scholarship, he found scholarship students' progress about the same as similar public school students', and judged that the scholarship "likely has small positive effects."
+The state's first evaluator did make the comparison. Economist David N. Figlio, then at the University of Florida, used students who had taken both kinds of test to line up the scores. In 2011, he found that scholarship students made about the same progress as similar public school students, and judged that the scholarship "likely has small positive effects."
 
-The latest report covers 2023-24, the first year vouchers were open to every child. Students on the main voucher scored a little above the national middle; a year earlier, at or below it. The report does not say why. But most new scholarship students in 2023 had already been in private school, as the second post reported, and a change in who takes a test can raise the average without anyone learning more.
+Other studies looked at college. In 2019, the Urban Institute, a Washington research group, followed students who got a scholarship from 2003 to 2011. Of those who started in elementary or middle school, 57 in 100 went to college, against 51 in 100 of similar public school students. About one more in 100 earned a bachelor's degree. The authors cautioned that the two groups "could differ in unmeasured ways."
 
-Other studies looked past test scores. In 2019, the Urban Institute, a Washington research group, followed Tax Credit students who joined from 2003 to 2011. Of those who joined in elementary or middle school, about 57 in 100 went to college, against 51 in 100 of similar public school students. About one more in 100 earned a bachelor's degree. The study did not report what they studied, and the authors cautioned that the groups "could differ in unmeasured ways."
+Critics say gains like these are small. Joshua Cowen, a Michigan State University professor of education policy, wrote in 2022 that such gains in voucher studies "are very modest in size," especially next to test-score losses in states such as Louisiana.
 
-Joshua Cowen, a Michigan State University professor of education policy, wrote in 2022 that such gains in voucher studies "are very modest in size," especially next to test-score losses in states such as Louisiana.
+What about students who stay in public schools? A 2023 study by Mr. Figlio and two colleagues found that, through 2017, Florida students whose schools had more private schools nearby did a little better on tests. In Indiana, a 2021 study found that public schools facing voucher competition improved at first, then fell behind.
 
-What about students who stay in public schools? In a 2023 study, Mr. Figlio and two colleagues found that, through 2017, Florida students whose public schools had more private schools nearby did a little better on tests and were absent and suspended less. Patrick Graff of the American Federation for Children, which campaigns for school choice, estimated in March 2026 that buying the same gains with more school money would have cost about 11 times what Florida gave up in tax credits, an estimate that combines the study with separate research on spending.
-
-The same study found a split: schools facing more competition became more likely to earn an A, but also a D or F. In Indiana, Yusuf Canbolat of Indiana University found in 2021 that public schools facing voucher competition improved at first, then fell behind, which he tied to higher-achieving students leaving. Florida's public schools also have less money per student than in 2019-20 after inflation, as the sixth post reported. No study has measured what that has done to learning.
-
-Every Florida study here ends before 2018, when the Tax Credit program served fewer than 4 in 100 students, mostly from low-income families. Today there is one scholarship student for every six public school students.
+Every Florida study here ends before 2018, when the program was small and mostly for low-income families. Today there is one scholarship student for every six public school students, and any family can apply.
 
 Not shown to work is not the same as shown to fail. The studies that exist found small gains in Florida and losses elsewhere. What is missing is evidence on the program Florida runs today, including the comparison its own law asks for.
 
-Private school leaders have said they prefer national tests. In 2019, Howard Burke, executive director of the Florida Association of Christian Colleges and Schools, said Christian schools use tests such as the Stanford and called the state's exams "poor."
-
-Supporters also say test scores were never the main point for families. In a 2017 survey of Tax Credit families by EdChoice, which promotes school choice, 4 in 100 parents named test scores among their top three reasons for choosing a school, 12th of 13 reasons. A religious environment came first, named by 66 in 100. "Parents can leave a provider that is not serving their child and take their education dollars elsewhere," Katherine Bathgate, a senior adviser with EdChoice, wrote in October. Critics answer that taxpayers, too, have a right to know what their money buys.
+Supporters say test scores were never the main point. In a 2017 survey of Tax Credit families by EdChoice, which promotes school choice, parents ranked test scores 12th of 13 reasons for choosing a school. A religious environment came first. "Parents can leave a provider that is not serving their child and take their education dollars elsewhere," Katherine Bathgate, a senior adviser with EdChoice, wrote in October. Critics answer that taxpayers, too, have a right to know what their money buys.
 
 Each spring, Florida's voucher students still take a test. The state's reports say where they stand, not whether vouchers moved them. The next post looks at the rules that follow public money into private schools.
 
@@ -167,6 +161,13 @@ Sources for this post:
 ---
 
 ## Editor's notes
+
+**Draft 7 (10 Dec 2026, RJ: "Post 8 is too much in the weeds."):**
+- Cut to about 600 words from about 910. One main point (Florida cannot say whether vouchers help students learn, and the law's own comparison is not being made), with a few concrete examples.
+- Kept: the opening; the law's comparison rule and the reports' reason for not making it; the Stanford/Iowa example and Howard Burke's "poor"; Figlio's comparison; the college result (57 vs 51 in 100); Cowen; the Florida and Indiana studies of students who stay; "not shown to work"; the 2017 survey and Bathgate.
+- Cut from the text (all still in the fact-check table and notes): the $250,000 grant; the department's duty to supply data; how many picked FAST and the school-by-school results; what a national test measures; "still just estimates"; the 2023-24 score rise and the change in who took the test; the degree-field sentence; Graff's 11-times estimate; the A-and-D/F split; the money-per-student sentence; "4 in 100 students"; the 4 and 66 in 100 survey figures.
+- Lost a named supporter on students who stay (Graff). The supporters' side now rests on the Florida competition study, the survey and Bathgate. Graff can return if RJ wants it.
+- The Indiana sentence no longer names Canbolat or the reason he gave (higher-achieving students leaving). Both are in the table.
 
 **Draft 6 (10 Dec 2026, RJ: post 9 repeats the testing; "would it be better to group that there?" Then: "Do schools explain why they don't take the standardized tests?" and "Use that information to make the post on testing more thorough"):**
 - Testing now lives in this post. Post 9 keeps one line pointing here.
