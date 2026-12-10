@@ -4,12 +4,12 @@ series: florida-vouchers
 number: 9
 status: draft
 image: image.png
-updated: 2026-12-04
+updated: 2026-12-10
 ---
 
 # Post 9 of 12: Different rules for private schools that take public money
 
-Draft 1, 4 Dec 2026. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
+Draft 2, 10 Dec 2026. Testing moved to post 8; the post now opens on what the rules do and don't require, at RJ's request. Draft 1, 4 Dec 2026. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
 
 ---
 
@@ -19,13 +19,11 @@ Florida vouchers, 9 of 12
 
 What Rules Come With a Florida Voucher?
 
-A private school that takes Florida's vouchers must test its students, check its staff's backgrounds and meet fire codes. It need not give the state's test, hire certified teachers or admit every child. (Florida calls its vouchers scholarships.)
+A private school that takes Florida's vouchers must check its staff's backgrounds and meet fire codes. It need not admit every child, serve students with disabilities or hire certified teachers. (Florida calls its vouchers scholarships.)
 
-Each spring, voucher students in grades 3 to 10 take a test. Their school picks it from a state list of national tests, or gives the state's own test if it asks to. The scores go to parents and to a state university, which reports the results each year, according to state law. No school gets a grade from them. Public schools, including charter schools, must give the state's test, and each one gets a grade from A to F.
+The rules start with Florida's general approach. "It is the intent of the Legislature not to regulate, control, approve, or accredit private educational institutions," state law says. The voucher law adds that letting students use scholarships at private schools "does not expand the regulatory authority" of the state.
 
-The difference starts with Florida's general approach. "It is the intent of the Legislature not to regulate, control, approve, or accredit private educational institutions," state law says. The voucher law adds that letting students use scholarships at private schools "does not expand the regulatory authority" of the state.
-
-Instead, a private school that takes scholarships must meet conditions set out in one section of state law. Its owners and staff must pass background checks. It must meet health and fire codes and keep a building in Florida where students see their teachers. It must have been open three years or post a bond. It must file a sworn statement each year that it follows the rules, and, above $250,000 a year in scholarships, a report from an independent accountant. The state visits each school when it first joins.
+Instead, a private school that takes scholarships must meet conditions set out in one section of state law. Its owners and staff must pass background checks. It must meet health and fire codes and keep a building in Florida where students see their teachers. It must have been open three years or post a bond. It must file a sworn statement each year that it follows the rules, and, above $250,000 a year in scholarships, a report from an independent accountant. The state visits each school when it first joins. Its students in grades 3 to 10 take a yearly test, usually a national one the school picks, and the school gets no state grade, as the eighth post described.
 
 Teachers need a bachelor's degree, three years of teaching experience, or "special skills, knowledge, or expertise" in what they teach. They do not need a state teaching certificate, as teachers in district and charter schools do. No state curriculum applies.
 
@@ -43,7 +41,7 @@ In May 2026, the Florida Education Association, the statewide teachers union, su
 
 Supporters see parents as the check that matters, with the state stepping in against fraud. Critics see public money arriving without the rules that come with it in public schools.
 
-This spring, Florida's voucher students will again take a test their school chose. The state will learn how they scored, but not how their schools compare with public schools. The next post asks who profits from the programs, and who decides how they run.
+In 2025-26, 163,242 children with disabilities had a scholarship, and more than half of Florida's private schools say they serve none. Whether a school takes a child, with or without a disability, is the school's decision. The next post asks who profits from the programs, and who decides how they run.
 
 Sources are in the first comment.
 
@@ -112,6 +110,7 @@ Sources for this post:
 | Spar quote | WUSF, May 5, 2026: "With this lawsuit we are simply asking for accountability, transparency and a basic set of educational standards." Our extraction may have cut the sentence short; check the full quote before posting |
 | The state: "is a universally available, parent-directed scholarship program" | WLRN/Florida Phoenix, June 26, 2026, quoting the state's 40-page response: "FES-EO is a universally available, parent-directed scholarship program." FES-EO = the general Family Empowerment Scholarship |
 | No ruling as of early December | Our search, 4 Dec 2026 (WUSF, WLRN, Florida Phoenix). Stated as our search |
+| Closing: 163,242 with disability scholarships in 2025-26; more than half of private schools serve no students with disabilities | Same sources as the rows above (CS/SB 318 analysis, p. 3; ProPublica, Sept. 11, 2026). "Whether a school takes a child ... is the school's decision": s. 1002.421 sets no admissions duty beyond 42 U.S.C. 2000d (row above) |
 | Next post: who profits and who decides | Series plan, post 10 |
 | Image: checklist of seven rules for district, charter and voucher private schools | Same sources as the rows above. District schools: certified teachers (s. 1012.55), background screening (s. 1012.32), building and fire codes (s. 1013.12), annual financial audit (ss. 11.45 and 218.39). Charter: annual audit, s. 1002.33(9)(j)2. IDEA duties apply to public schools, including charters (34 C.F.R. 300.209). District-column rows rest on these statutes as cited; their exact wording was not re-extracted for this draft; check before posting |
 
@@ -140,6 +139,13 @@ Sources for this post:
 
 ## Editor's notes
 
+**Draft 2 (10 Dec 2026, RJ: "I believe we are already tackling test results somewhere else. would it be better to group that there?"):**
+- Cut the two opening paragraphs on the spring test and the closing that returned to it. Testing is now one sentence in the list of conditions, pointing to post 8, which covers the tests, why schools choose them and what the scores can't show.
+- New summary line leads with admissions, disability services and teachers. New closing returns to the disability count, the post's most recent number.
+- Image unchanged: the testing row stays as one rule of seven in the comparison.
+- Post 8's closing line already points to "the rules that follow public money into private schools," so it needs no change.
+- About 800 words of post text, down from about 850.
+
 **Draft 1 (4 Dec 2026, RJ: "let's start drafting post 9 too"):**
 - Scope from the plan: academic, teacher and financial standards; admissions; special-education rights; documented failures. Stayed on private schools that take vouchers. Charter rules appear only as the comparison readers need.
 - Opening picks up post 8's last line ("starting with that test").
@@ -149,4 +155,4 @@ Sources for this post:
 - Plain language: no statistical terms. "Free appropriate public education" is described rather than named.
 - Sentences to weigh: "The state enforces the rules mostly after money has been paid" is a characterization supported by the statute and one case, not a finding of any audit. A softer version: "When a school breaks the rules, the state can cut it off."
 - Primary records still to pull before posting: the Little Wings recommended order (DOAH), the FEA complaint, and the Florida Channel video or minutes for Rep. Fine's remark. Each is flagged in the table.
-- About 850 words of post text, a little over the 800 target.
+- About 850 words of post text, a little over the 800 target. (Draft 1.)

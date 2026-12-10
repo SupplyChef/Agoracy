@@ -4,12 +4,12 @@ series: florida-vouchers
 number: 8
 status: draft
 image: image.png
-updated: 2026-12-04
+updated: 2026-12-10
 ---
 
 # Post 8 of 12: Results, for voucher students and for the public schools they leave
 
-Draft 5, 5 Dec 2026. Corrects "different tests" (RJ asked: not FAST?). Draft 4, 4 Dec 2026: Leads with what Florida's law requires and what its reports do and don't show, and separates "not shown to work" from "shown to fail," at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
+Draft 6, 10 Dec 2026. Testing covered more fully (which tests, what a national test shows, why schools choose them, what parents rank highest), and the testing material moved here from post 9, at RJ's request. Draft 5, 5 Dec 2026: corrects "different tests" (RJ asked: not FAST?). Draft 4, 4 Dec 2026: Leads with what Florida's law requires and what its reports do and don't show, and separates "not shown to work" from "shown to fail," at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
 
 ---
 
@@ -23,7 +23,7 @@ After 25 years, and $4 billion in 2024-25 alone, Florida cannot say whether its 
 
 Florida requires voucher students in grades 3 to 10 to take a test each year. (Florida calls its vouchers scholarships.) A state university, paid up to $250,000 a year, reports on the scores. By law, the report must include, "to the extent possible," a comparison with similar public school students, using data the Department of Education supplies.
 
-The reports we checked, from 2015 to 2025, did not make that comparison. Public school students take the state test, now called FAST. Each private school picks its test: one from a state list of national tests or, if it asks, FAST. The reports do not say how many picked FAST. Because the tests differ, "such a comparison may not be valid," Florida State University researchers wrote in June 2025. The reports do give results for each private school with at least 30 tested students.
+The reports we checked, from 2015 to 2025, did not make that comparison. Public school students take the state test, now called FAST. Each private school picks its test: one from a state list of national tests, such as the Iowa, Stanford or TerraNova, or, if it asks, FAST. The reports do not say how many picked FAST. A national test shows how a student ranks against a sample of students across the country, not against Florida's public school students. Because the tests differ, "such a comparison may not be valid," Florida State University researchers wrote in June 2025. The reports do give results for each private school with at least 30 tested students.
 
 The state's first evaluator faced the same problem. Economist David N. Figlio, then at the University of Florida, translated scores using students who had taken both kinds of test, and called the results "still just estimates." In a 2011 report, from years when only low-income children could get a scholarship, he found scholarship students' progress about the same as similar public school students', and judged that the scholarship "likely has small positive effects."
 
@@ -41,7 +41,9 @@ Every Florida study here ends before 2018, when the Tax Credit program served fe
 
 Not shown to work is not the same as shown to fail. The studies that exist found small gains in Florida and losses elsewhere. What is missing is evidence on the program Florida runs today, including the comparison its own law asks for.
 
-Supporters say test scores were never the main point. "Parents can leave a provider that is not serving their child and take their education dollars elsewhere," Katherine Bathgate, a senior adviser with EdChoice, which promotes school choice, wrote in October. Critics answer that taxpayers, too, have a right to know what their money buys.
+Private school leaders have said they prefer national tests. In 2019, Howard Burke, executive director of the Florida Association of Christian Colleges and Schools, said Christian schools use tests such as the Stanford and called the state's exams "poor."
+
+Supporters also say test scores were never the main point for families. In a 2017 survey of Tax Credit families by EdChoice, which promotes school choice, 4 in 100 parents named test scores among their top three reasons for choosing a school, 12th of 13 reasons. A religious environment came first, as the fourth post reported. "Parents can leave a provider that is not serving their child and take their education dollars elsewhere," Katherine Bathgate, a senior adviser with EdChoice, wrote in October. Critics answer that taxpayers, too, have a right to know what their money buys.
 
 Each spring, Florida's voucher students still take a test. The state's reports say where they stand, not whether vouchers moved them. The next post looks at the rules that follow public money into private schools.
 
@@ -65,7 +67,9 @@ Sources for this post:
 10. Indiana: Yusuf Canbolat, "The long-term effect of competition on public school achievement: Evidence from the Indiana Choice Scholarship Program," Education Policy Analysis Archives 29, 2021. https://epaa.asu.edu/index.php/epaa/article/view/6311
 11. Money per public school student and Broward closures: see the sixth and seventh posts.
 12. Scholarship and public school students today: see the first post.
-13. Katherine Bathgate, in "Education Savings Accounts: Boon or Boondoggle?" Education Next, Oct. 13, 2026. https://www.educationnext.org/education-savings-accounts-boon-or-boondoggle-three-experts-debate-esa-programs-forum/
+13. Howard Burke: Florida Phoenix, "An even playing field? Kids getting vouchers for private school can skip the litany of state exams in Florida," Feb. 22, 2019. https://floridaphoenix.com/2019/02/22/an-even-playing-field-kids-getting-vouchers-for-private-school-can-skip-the-litany-of-state-exams-in-florida/
+14. The 2017 survey: Jason Bedrick and Lindsey Burke, "Surveying Florida Scholarship Families," EdChoice, October 2018, p. 20. https://www.edchoice.org/wp-content/uploads/2018/10/2018-10-Surveying-Florida-Scholarship-Families-byJason-Bedrick-and-Lindsey-Burke.pdf
+15. Katherine Bathgate, in "Education Savings Accounts: Boon or Boondoggle?" Education Next, Oct. 13, 2026. https://www.educationnext.org/education-savings-accounts-boon-or-boondoggle-three-experts-debate-esa-programs-forum/
 
 ---
 
@@ -127,6 +131,10 @@ Sources for this post:
 | Today one scholarship student for every six public school students; any family can apply | Post 1: 2,859,600 public students (NCES CCD 2024-25) / 497,284 scholarship students (Auditor General 2026-046) = 5.75. HB 1 (2023): universal eligibility |
 | We found no study yet of universal vouchers' effects | Our searches, 4 Dec 2026 (NBER, Urban, Education Next, FSU LSI, Step Up's research page, Department of Education). The LSI reports describe levels, not effects. No 2024-25 LSI report found online. Stated as our search |
 | Image: FES national rank 2022-23 vs 2023-24; college 51 vs 57 in 100 | Same sources as the rows above. The image shows the reading and math percentiles (50th and 45th; 56th and 54th) |
+| National tests such as the Iowa, Stanford or TerraNova | FES Report 2024 (June 2025), p. 2: approved list includes the Iowa Assessments, Iowa Tests of Basic Skills, Stanford Achievement Test 10th Edition, TerraNova and NWEA MAP, among others; FAST allowed: "participating students may be administered the Florida Assessment of Student Thinking (FAST)" |
+| A national test ranks a student against a national sample, not against Florida public school students | Nationally norm-referenced tests report a student's standing against the test's national norm group (FES Report 2024, pp. 5-7, national percentile ranks and normal curve equivalents). P. 1: "there is no correspondence between the FAST and the nationally norm-referenced tests" |
+| 2019: Burke, executive director of the Florida Association of Christian Colleges and Schools; Christian schools use tests such as the Stanford; called the state exams "poor" | Florida Phoenix, Feb. 22, 2019. News, cited for what he said. One-word quote; check the article's full sentence before posting. 2019 is old; no more recent statement from a school group found (search, 9 Dec 2026). No count of schools giving FAST found in any LSI report |
+| 2017 EdChoice survey: 4 in 100 named test scores, 12th of 13; religious environment first | Bedrick and Burke, EdChoice, Oct. 2018, Figure 9, p. 20: standardized test scores 4%, 12th of 13; religious environment/instruction 66%, first. 14,752 usable responses from Tax Credit applicant families; not a random sample (p. 7). Full detail in post 4 |
 
 **Caveats:**
 1. Quotes were checked through a text extraction that limits verbatim excerpts in length. The FES report sentence, the Cowen phrase and the Graff sentence should be re-checked character for character before posting.
@@ -135,6 +143,8 @@ Sources for this post:
 ---
 
 ## Notes: details kept out of the main text
+
+- **Jason Bedrick (EdChoice), 2019,** on why private schools resist the state test: "We don't want to put every child in a small box — we want a diversity of options" (Florida Phoenix, Feb. 22, 2019). He also cited the survey above.
 
 - **What degrees? (RJ, 4 Dec.)** The Urban Institute studies (2017 and 2019) report only enrollment (two-year vs four-year; public vs private nonprofit; full-time) and degrees earned (associate's vs bachelor's). They do not report majors or fields, and they do not separate religious from secular colleges. What they do say: the rise in four-year enrollment "is concentrated in private (nonprofit) colleges," and larger estimates come from "private nonprofit colleges in Florida and out-of-state colleges." Many private nonprofit colleges are religiously affiliated, but the study does not say which ones students attended, so we cannot say whether they studied science, religion or anything else. We found no study that does.
 - **Size of the public school effect, in technical terms.** By 2013-14, a roughly 14 percent of a standard deviation larger gain in combined math and reading for students in schools facing above-median competition (FHK 2023, p. 268). About the difference between the 50th and 56th percentile (our conversion, assuming a normal distribution). A doubling of the program was associated with a 1.3 point (9.4 percent) drop in suspensions. Kept out of the text in draft 2 as too technical.
@@ -157,6 +167,13 @@ Sources for this post:
 ---
 
 ## Editor's notes
+
+**Draft 6 (10 Dec 2026, RJ: post 9 repeats the testing; "would it be better to group that there?" Then: "Do schools explain why they don't take the standardized tests?" and "Use that information to make the post on testing more thorough"):**
+- Testing now lives in this post. Post 9 keeps one line pointing here.
+- Added: examples of the national tests; a plain line on what a national test can and cannot show; Howard Burke (2019) on why Christian schools use national tests; and the 2017 EdChoice survey finding that 4 in 100 parents named test scores among their top three reasons, with religion first (full figures in post 4).
+- No individual school's stated reason for its test choice was found, and no report counts how many schools give FAST. Both said plainly or kept in the table.
+- Jason Bedrick's 2019 quote ("We don't want to put every child in a small box — we want a diversity of options") kept in the notes: Bathgate already makes the supporters' point.
+- About 900 words of post text, up from about 800. Over the target because RJ asked for more on testing; candidates to cut are in the notes.
 
 **Draft 5 (5 Dec 2026, RJ: "'the two groups take different tests' not FAST?"):**
 - RJ was right to question it. "Different tests" was too broad. Private schools may give FAST (s. 1002.394(9)(c)2), but each school chooses its test, and the state list of national tests is the default. The reports don't say how many give FAST, and they don't show voucher students' own FAST scores. The post now says this.
