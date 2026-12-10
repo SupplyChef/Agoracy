@@ -9,7 +9,7 @@ updated: 2026-12-10
 
 # Post 7 of 12: What it means for a school district
 
-Draft 9, 10 Dec 2026. Wording only, at RJ's request: "keep the sentences clear and simple." Facts, examples, quotes and order are unchanged from draft 8. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png) (unchanged).
+Draft 9, 10 Dec 2026. Wording only, at RJ's request: "keep the sentences clear and simple." Facts, examples, quotes and order are unchanged from draft 8. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png), redone 10 Dec 2026 to show the post's point (students lost, then what the district is doing).
 
 ---
 
@@ -102,6 +102,7 @@ Sources for this post:
 | Holness quote, April | WLRN, April 21, 2026: "We should have progressively reduced the number of staff over many years based upon the continual student decline." |
 | May: board voted to cut 1,000 jobs, mostly in the district office; about 700 already vacant | WLRN, May 11, 2026: approved 7-2; "The re-organization of roles is mostly focused on district administrative staff and vacant positions"; "300 roles are currently occupied and about 700 are vacant" |
 | DeSantis quote, April 2024, as Duval weighed closures | Action News Jax, April 16, 2024: "Ultimately, we want parents to be the ones that are driving this by being able to choose the school that's best for them." News report; no transcript found |
+| Image (10 Dec 2026): "Empty seats, closed schools." About 24,000 lost (9 percent), 2020-21 to 2025-26, split 4,200 fewer children / 19,900 other schooling; children aged 5 to 17 down 1.6 percent; 60,000+ empty seats; January 2026, six closures, about $1.2 million a year each on average; May 2026, 1,000 jobs cut, mostly district office, about 700 already empty; Dec. 15, 2026 vote | Same sources and figures as the rows above (district memo and Appendix A; Census V2025; district page; WLRN Oct. 6 and May 11, 2026). Nothing on the image is absent from the text except the 4,200/19,900 split, which is the arithmetic in the five-in-six row |
 
 **Caveats:**
 1. The six-closure savings come from WLRN's reporting of district documents. Find the closure memo before posting.
@@ -164,6 +165,12 @@ Sources for this post:
 ---
 
 ## Editor's notes
+
+**Image update (10 Dec 2026, RJ: "make sure the graphs match the stories/points"):**
+- The old image showed only why Broward lost students (the 24,000 split), which is the first third of the post. Since draft 8 the post is about what falling enrollment means for a district: empty seats, closures and staff cuts. The new image keeps the split, shortened, and adds what the district is doing: 60,000+ empty seats, the six closures voted in January 2026 (about $1.2 million a year each), the 1,000 job cuts voted in May 2026 (about 700 already empty) and the Dec. 15 vote.
+- Title now echoes the headline: "Empty seats, closed schools."
+- Dropped from the image: the 260,715 to 236,667 count and the private-school gain of about 6,500 (both still in the text and the table).
+- Every number on the image appears in the text, except the 4,200 and 19,900 split, which is the arithmetic behind "five in six" (fact-check table). Sources and the method are printed on the image. 1080 by 1080.
 
 **Draft 9 (10 Dec 2026, RJ: "I think the material and flow are great now. Just the wording could be improved: keep the sentences clear and simple."):**
 - Wording only. No fact, figure, quote, source or paragraph order changed.
