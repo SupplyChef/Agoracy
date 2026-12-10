@@ -9,7 +9,7 @@ updated: 2026-12-10
 
 # Post 8 of 12: Results, for voucher students and for the public schools they leave
 
-Draft 7, 10 Dec 2026. Simplified, at RJ's request ("too much in the weeds"); diff against draft 6 in the project files. Draft 6, 10 Dec 2026: testing covered more fully (which tests, what a national test shows, why schools choose them, what parents rank highest), and the testing material moved here from post 9, at RJ's request. Draft 5, 5 Dec 2026: corrects "different tests" (RJ asked: not FAST?). Draft 4, 4 Dec 2026: Leads with what Florida's law requires and what its reports do and don't show, and separates "not shown to work" from "shown to fail," at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
+Draft 8, 10 Dec 2026. Answers RJ's question, "if the vouchers are so great why no proof of effectiveness?" Draft 7, 10 Dec 2026: simplified, at RJ's request ("too much in the weeds"); diff against draft 6 in the project files. Draft 6, 10 Dec 2026: testing covered more fully (which tests, what a national test shows, why schools choose them, what parents rank highest), and the testing material moved here from post 9, at RJ's request. Draft 5, 5 Dec 2026: corrects "different tests" (RJ asked: not FAST?). Draft 4, 4 Dec 2026: Leads with what Florida's law requires and what its reports do and don't show, and separates "not shown to work" from "shown to fail," at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
 
 ---
 
@@ -33,11 +33,11 @@ Critics say gains like these are small. Joshua Cowen, a Michigan State Universit
 
 What about students who stay in public schools? A 2023 study by Mr. Figlio and two colleagues found that, through 2017, Florida students whose schools had more private schools nearby did a little better on tests. In Indiana, a 2021 study found that public schools facing voucher competition improved at first, then fell behind.
 
-Every Florida study here ends before 2018, when the program was small and mostly for low-income families. Today there is one scholarship student for every six public school students, and any family can apply.
+Why, after 25 years, is there no clear proof either way? The records point to three reasons. First, the state's own reports do not compare voucher students with public school students, because their schools can choose a different test. Second, a fair comparison is hard: families who choose private school may differ from those who don't in ways no record shows, as the Urban Institute's authors warned. Third, the program open to every child began only in 2023, too recently for studies of who goes to college. Every Florida study here ends before 2018, when the program was small and mostly for low-income families. Today there is one scholarship student for every six public school students.
 
 Not shown to work is not the same as shown to fail. The studies that exist found small gains in Florida and losses elsewhere. What is missing is evidence on the program Florida runs today, including the comparison its own law asks for.
 
-Supporters say test scores were never the main point. In a 2017 survey of Tax Credit families by EdChoice, which promotes school choice, parents ranked test scores 12th of 13 reasons for choosing a school. A religious environment came first. "Parents can leave a provider that is not serving their child and take their education dollars elsewhere," Katherine Bathgate, a senior adviser with EdChoice, wrote in October. Critics answer that taxpayers, too, have a right to know what their money buys.
+Supporters reply that the Florida studies point their way, and that test scores were never the main point. In a 2017 survey of Tax Credit families by EdChoice, which promotes school choice, parents ranked test scores 12th of 13 reasons for choosing a school. A religious environment came first. "Parents can leave a provider that is not serving their child and take their education dollars elsewhere," Katherine Bathgate, a senior adviser with EdChoice, wrote in October. Critics answer that taxpayers, too, have a right to know what their money buys.
 
 Each spring, Florida's voucher students still take a test. The state's reports say where they stand, not whether vouchers moved them. The next post looks at the rules that follow public money into private schools.
 
@@ -161,6 +161,12 @@ Sources for this post:
 ---
 
 ## Editor's notes
+
+**Draft 8 (10 Dec 2026, RJ: "if the vouchers are so great why no proof of effectiveness?"):**
+- Added one paragraph that answers the question with three documented reasons. (1) The state's reports make no comparison, because voucher schools can choose a different test (the reports, s. 1002.394(9)(c)). (2) A fair comparison is hard, because families who choose may differ in ways no record shows (Urban Institute: groups "could differ in unmeasured ways"). (3) The universal program began in 2023, too recently for college studies (ch. 2023-16; the Urban study needed students who joined by 2011). The "before 2018" and one-in-six sentences were folded into it.
+- No motive is stated or implied. The post does not say anyone avoided a study. We found no record of that (see the draft 4 notes).
+- The supporters' reply now leads with their two points: the Florida studies found small gains, and test scores were never the main point.
+- About 660 words, up from about 610.
 
 **Draft 7 (10 Dec 2026, RJ: "Post 8 is too much in the weeds."):**
 - Cut to about 600 words from about 910. One main point (Florida cannot say whether vouchers help students learn, and the law's own comparison is not being made), with a few concrete examples.
