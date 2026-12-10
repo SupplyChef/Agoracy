@@ -9,7 +9,7 @@ updated: 2026-12-10
 
 # Post 8 of 12: Results, for voucher students and for the public schools they leave
 
-Draft 8, 10 Dec 2026. Answers RJ's question, "if the vouchers are so great why no proof of effectiveness?" Draft 7, 10 Dec 2026: simplified, at RJ's request ("too much in the weeds"); diff against draft 6 in the project files. Draft 6, 10 Dec 2026: testing covered more fully (which tests, what a national test shows, why schools choose them, what parents rank highest), and the testing material moved here from post 9, at RJ's request. Draft 5, 5 Dec 2026: corrects "different tests" (RJ asked: not FAST?). Draft 4, 4 Dec 2026: Leads with what Florida's law requires and what its reports do and don't show, and separates "not shown to work" from "shown to fail," at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png).
+Draft 8, 10 Dec 2026. Answers RJ's question, "if the vouchers are so great why no proof of effectiveness?" Draft 7, 10 Dec 2026: simplified, at RJ's request ("too much in the weeds"); diff against draft 6 in the project files. Draft 6, 10 Dec 2026: testing covered more fully (which tests, what a national test shows, why schools choose them, what parents rank highest), and the testing material moved here from post 9, at RJ's request. Draft 5, 5 Dec 2026: corrects "different tests" (RJ asked: not FAST?). Draft 4, 4 Dec 2026: Leads with what Florida's law requires and what its reports do and don't show, and separates "not shown to work" from "shown to fail," at RJ's request. Parts: the post text, the first comment (sources), the fact-check table, the notes, and the editor's notes. Image: [image.png](image.png), redone 10 Dec 2026 for draft 8.
 
 ---
 
@@ -64,6 +64,7 @@ Sources for this post:
 13. Howard Burke: Florida Phoenix, "An even playing field? Kids getting vouchers for private school can skip the litany of state exams in Florida," Feb. 22, 2019. https://floridaphoenix.com/2019/02/22/an-even-playing-field-kids-getting-vouchers-for-private-school-can-skip-the-litany-of-state-exams-in-florida/
 14. The 2017 survey: Jason Bedrick and Lindsey Burke, "Surveying Florida Scholarship Families," EdChoice, October 2018, p. 20. https://www.edchoice.org/wp-content/uploads/2018/10/2018-10-Surveying-Florida-Scholarship-Families-byJason-Bedrick-and-Lindsey-Burke.pdf
 15. Katherine Bathgate, in "Education Savings Accounts: Boon or Boondoggle?" Education Next, Oct. 13, 2026. https://www.educationnext.org/education-savings-accounts-boon-or-boondoggle-three-experts-debate-esa-programs-forum/
+16. Image only, scholarship students each year: Florida Department of Education, McKay and Tax Credit Scholarship quarterly reports (https://www.fldoe.org/schools/school-choice/k-12-scholarship-programs/ftc/quarterly-reports.stml); OPPAGA Report 08-68 (https://oppaga.fl.gov/Documents/Reports/08-68.pdf); Florida Senate interim report 2004-130 (https://www.flsenate.gov/UserContent/Committees/Publications/InterimWorkProgram/2004/pdf/2004-130ed.pdf); Florida Auditor General Report 2026-046 (https://flauditor.gov/pages/pdf_files/2026-046.pdf).
 
 ---
 
@@ -124,7 +125,9 @@ Sources for this post:
 | Fewer than 4 in 100 Florida students, mostly from low-income families | FHK 2023: "about 3.6 percent of all K–12 students in Florida" in 2017-18. Eligibility then: household income limit (raised over time; some families above the free-lunch line qualified by 2016) plus foster care and similar categories. Hence "mostly" |
 | Today one scholarship student for every six public school students; any family can apply | Post 1: 2,859,600 public students (NCES CCD 2024-25) / 497,284 scholarship students (Auditor General 2026-046) = 5.75. HB 1 (2023): universal eligibility |
 | We found no study yet of universal vouchers' effects | Our searches, 4 Dec 2026 (NBER, Urban, Education Next, FSU LSI, Step Up's research page, Department of Education). The LSI reports describe levels, not effects. No 2024-25 LSI report found online. Stated as our search |
-| Image: FES national rank 2022-23 vs 2023-24; college 51 vs 57 in 100 | Same sources as the rows above. The image shows the reading and math percentiles (50th and 45th; 56th and 54th) |
+| Image (10 Dec 2026): scholarship students each year, all programs, 1999-00 to 2024-25; band over 2002-03 to 2016-17, "Years the Florida studies cover"; 138,000 in 2016-17; 497,000 in 2024-25 | Counts from the project workbook (florida_school_funding_enrollment_1994-2026.xlsx, "Annual series," column H), compiled from DOE McKay and Tax Credit quarterly reports, Senate interim report 2004-130 and bill analyses (McKay to 2005-06), OPPAGA 08-68, DOE Gardiner fast facts and Auditor General 2026-046 (FES and FTC from 2021-22). 2016-17: 31,499 McKay + 98,936 FTC + 8,000 Gardiner = 138,435. 2024-25: 497,284 (Auditor General, as in post 1). 2020-21 includes an estimated FES Educational Options count (workbook, marked orange). Band: FHK 2023 main sample 2002-03 to 2016-17; Figlio 2011 (2009-10) and Urban 2019 (joined 2003-2011) fall inside it. Bars only show the trend; only the two labelled values are stated |
+| Image: "Every Florida study ends before 2018, when the program was small and mostly for low-income families"; one scholarship student for every six public school students in 2024-25 | Same as the text rows above ("Every Florida study here ends before 2018"; "Fewer than 4 in 100"; 2,859,600 / 497,284 = 5.75) |
+| Image: Figlio 2011, progress about the same, "likely has small positive effects"; Urban 2019, joined 2003 to 2011 in elementary or middle school, 57 vs 51 in 100 went to college; state reports 2015 to 2025, no comparison, "the reports say the tests differ" | Same as the Figlio, Urban and report rows above |
 | National tests such as the Iowa, Stanford or TerraNova | FES Report 2024 (June 2025), p. 2: approved list includes the Iowa Assessments, Iowa Tests of Basic Skills, Stanford Achievement Test 10th Edition, TerraNova and NWEA MAP, among others; FAST allowed: "participating students may be administered the Florida Assessment of Student Thinking (FAST)" |
 | A national test ranks a student against a national sample, not against Florida public school students | Nationally norm-referenced tests report a student's standing against the test's national norm group (FES Report 2024, pp. 5-7, national percentile ranks and normal curve equivalents). P. 1: "there is no correspondence between the FAST and the nationally norm-referenced tests" |
 | 2019: Burke, executive director of the Florida Association of Christian Colleges and Schools; Christian schools use tests such as the Stanford; called the state exams "poor" | Florida Phoenix, Feb. 22, 2019. News, cited for what he said. One-word quote; check the article's full sentence before posting. 2019 is old; no more recent statement from a school group found (search, 9 Dec 2026). No count of schools giving FAST found in any LSI report |
@@ -132,7 +135,7 @@ Sources for this post:
 
 **Caveats:**
 1. Quotes were checked through a text extraction that limits verbatim excerpts in length. The FES report sentence, the Cowen phrase and the Graff sentence should be re-checked character for character before posting.
-2. The 2022-23 and 2023-24 FES groups differ in size (47,036 vs 86,073 students in tested grades), which is part of why the post does not treat the rise as progress.
+2. The 2022-23 and 2023-24 FES groups differ in size (47,036 vs 86,073 students in tested grades), which is part of why the post does not treat the rise as progress. (Notes only since draft 7; the image no longer shows these ranks.)
 
 ---
 
@@ -161,6 +164,11 @@ Sources for this post:
 ---
 
 ## Editor's notes
+
+**Image update (10 Dec 2026, RJ: "make sure the graphs match the stories/points"):**
+- The old image led with voucher students' national test ranks (50th and 45th percentiles in 2022-23; 56th and 54th in 2023-24). Draft 7 cut those numbers from the text, and draft 8 is about why there is no clear proof either way. The image no longer matched.
+- New image, "The evidence covers a smaller program": scholarship students each year from 1999-00 to 2024-25, with the years the Florida studies cover shaded (2002-03 to 2016-17) and 2023, when the program opened to every child, marked. It shows the third reason in the text. Below it, what the studies found (Figlio 2011; Urban Institute 2019, 57 vs 51 in 100) and the first reason (the state's reports make no comparison; they say the tests differ).
+- Every number and quote on the image is in the text, except the yearly bar heights and the 138,000 label, which come from the project workbook (fact-check table; first comment, source 16). 1080 by 1080, sources printed on it.
 
 **Draft 8 (10 Dec 2026, RJ: "if the vouchers are so great why no proof of effectiveness?"):**
 - Added one paragraph that answers the question with three documented reasons. (1) The state's reports make no comparison, because voucher schools can choose a different test (the reports, s. 1002.394(9)(c)). (2) A fair comparison is hard, because families who choose may differ in ways no record shows (Urban Institute: groups "could differ in unmeasured ways"). (3) The universal program began in 2023, too recently for college studies (ch. 2023-16; the Urban study needed students who joined by 2011). The "before 2018" and one-in-six sentences were folded into it.
