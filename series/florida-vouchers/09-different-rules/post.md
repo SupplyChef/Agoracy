@@ -4,7 +4,7 @@ series: florida-vouchers
 number: 9
 status: draft
 image: image.png
-updated: 2026-12-10
+updated: 2026-12-23
 ---
 
 # Post 9 of 12: Different rules for private schools that take public money
@@ -41,7 +41,7 @@ In May 2026, the Florida Education Association, the statewide teachers union, su
 
 Supporters see parents as the check that matters, with the state stepping in against fraud. Critics see public money arriving without the rules that come with it in public schools.
 
-In 2025-26, 163,242 children with disabilities had a scholarship, and more than half of Florida's private schools say they serve none. Whether a school takes a child, with or without a disability, is the school's decision. The next post asks who profits from the programs, and who decides how they run.
+In 2025-26, 163,242 children with disabilities had a scholarship, and more than half of Florida's private schools say they serve none. Whether a school takes a child, with or without a disability, is the school's decision. The next post asks who profits from the money, and who pays to shape the rules.
 
 Sources are in the first comment.
 
@@ -138,6 +138,8 @@ Sources for this post:
 ---
 
 ## Editor's notes
+
+**Closing line (23 Dec 2026, RJ):** "The next post asks who profits from the programs, and who decides how they run" became "The next post asks who profits from the money, and who pays to shape the rules," to match post 10 as drafted.
 
 **Draft 2 (10 Dec 2026, RJ: "I believe we are already tackling test results somewhere else. would it be better to group that there?"):**
 - Cut the two opening paragraphs on the spring test and the closing that returned to it. Testing is now one sentence in the list of conditions, pointing to post 8, which covers the tests, why schools choose them and what the scores can't show.
