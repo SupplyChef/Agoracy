@@ -221,11 +221,30 @@ Second pass, 24 Dec 2026, after RJ allowed the state sites. Dollars are nominal 
 | Scott Woodrey is an officer of Charter Schools USA | Not confirmed | No record we have names him at CSUSA |
 | Red Apple is tied to Charter Schools USA | Circumstantial | Same building (800 Corporate Drive); Red Apple's registered agent, Tripp Scott P.A., is also one of CSUSA's registered lobbying firms (section 4b); Red Apple leases buildings to CSUSA-managed schools (section 3b). Two CSUSA school audits read (Poinciana, Plantation) do not call Red Apple related or affiliated |
 
-**How to close it.** Look up on sunbiz: Academica Dade LLC and Academica Management LLC (managers), Charter Schools USA, Inc. (officers), and the remaining School Development LLCs. If Ignacio Zulueta or Fernando Zulueta manages the Academica companies, and Scott Woodrey or Jonathan Hage is a CSUSA officer, the links are confirmed. Until then, posts should say "a company managed by Ignacio Zulueta" and "a company whose president is Scott Woodrey," and give the audits' affiliate language separately.
+**Second lookup (RJ, sunbiz.org, 24 Dec 2026): the management companies**
+
+- **Academica Dade LLC** (L05000029409, filed March 22, 2005, active), 6340 Sunset Dr., Miami. Manager: Academica Management LLC. Registered agent Collette Papa, Esq., 6340 Sunset Drive.
+- **Academica Management LLC** (L05000030709, filed March 29, 2005, active), 6340 Sunset Drive. Manager: Academica Corporation, same address. Same registered agent.
+- **Charter Schools USA, Inc.** (F99000004646), a Delaware corporation registered in Florida since Sept. 9, 1999, 800 Corporate Drive, Suite 700, Fort Lauderdale. Officer/director: Jonathan K. Hage, title "DP." Registered agent: Tripp Scott, P.A., attention Edward J. Pozzuoli, Esq.
+
+**What the corporate records now establish, and what they don't**
+
+| Link | Status | Evidence |
+|---|---|---|
+| Academica Dade LLC is controlled by Academica Management LLC, which is controlled by Academica Corporation | Confirmed | Sunbiz manager listings |
+| A named person controls Academica | Not established | The chain ends at Academica Corporation. Its officers are not in what we have. Fernando Zulueta calls himself "CEO - ACADEMICA" in Division of Elections records only |
+| School Development HC Finance LLC is part of Academica | Not established | Different manager (Ignacio G. Zulueta, a person, not an Academica entity), different registered agent (Annette Iraola, not Collette Papa) and a different street address (6457 Sunset Drive, not 6340). Its campaign reports, however, give 6340 Sunset Drive, Academica's address |
+| Jonathan K. Hage is an officer or director of Charter Schools USA | Confirmed | Sunbiz officer listing |
+| Red Apple Development is part of Charter Schools USA | Not established, but closer | Same registered agent and the same attorney (Tripp Scott, P.A., Edward J. Pozzuoli). Same building (Suite 124 vs. Suite 700). Red Apple leases buildings to CSUSA-managed schools. But its listed officer is Scott Woodrey, not Mr. Hage or CSUSA, and the two CSUSA school audits read do not call Red Apple related |
+| The "School Development" landlords named in two Academica school audits are Academica affiliates | Confirmed, by those audits | Section 3a. Those audits do not say who owns them |
+
+**How to say it now.** "School Development HC Finance LLC, a company managed by Ignacio G. Zulueta that lists Academica's address on its campaign reports, gave $1.68 million." "Red Apple Development LLC, which shares a building and a registered agent with Charter Schools USA and leases buildings to its schools, gave $392,301." Don't call either one "Academica's" or "CSUSA's" company.
+
+**What would close it.** (1) Academica Corporation's sunbiz page (officers). (2) The detail pages for School Development HG II LLC and School Development LLC, the two landlords the audits call Academica affiliates: if Ignacio Zulueta manages those too, the audits' "affiliate" language ties him to Academica in a primary record. (3) Red Apple's 2018 amendment and articles, which may name its members. (4) The CSUSA audit notes for other schools, some of which may describe Red Apple's relationship.
 
 ### 4d. Still not done
 - What the Florida Federation for Children PAC spent the money on (its expenditure reports).
-- Officers of the Academica companies and Charter Schools USA (sunbiz.org), to finish section 4c.
+- The four lookups listed at the end of section 4c.
 
 ## 5. Accountability, testing and oversight
 
@@ -263,4 +282,4 @@ s. 1002.421(1)(h): a bachelor's degree, three years of teaching, or "special ski
 2. Public-records request to the Department of Education: scholarship payments by private school, 2023-24 to 2025-26; the s. 1002.421(2)(c) annual reports; the outcome of OIG case 2025-0006.
 3. Read Step Up For Students Inc's full 990 (EIN 87-3825479) and Step Up Florida's 2024-25 contractor list.
 4. Sample 20 charter audits across Academica, Charter Schools USA and others for fees, landlords and affiliate language; pull corporate filings for the landlord LLCs.
-5. Finish section 4c (officers of Academica companies and Charter Schools USA on sunbiz.org), and trace the Florida Federation for Children PAC's spending.
+5. Finish section 4c (the four lookups listed there), and trace the Florida Federation for Children PAC's spending.
