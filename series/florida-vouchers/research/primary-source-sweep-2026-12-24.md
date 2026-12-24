@@ -201,9 +201,68 @@ Second pass, 24 Dec 2026, after RJ allowed the state sites. Dollars are nominal 
 - The union reports only its outside firm here. Its staff lobbyists, like Step Up's own staff, are not in these files. Federal 990 lobbying figures (section 1d) include in-house staff for Step Up.
 - "Step Up Suncoast," which also appears in the files, is an unrelated Sarasota-area anti-poverty group.
 
-### 4c. Still not done
+### 4c. Who controls the two landlord companies (corporate records, added 24 Dec 2026)
+
+- **Source:** Florida Division of Corporations (sunbiz.org), "Detail by Entity Name" pages and 2026 annual reports, looked up by RJ and sent as PDFs.
+- **School Development HC Finance LLC** (document L11000089779, filed Aug. 4, 2011, active). Principal address 6457 Sunset Drive, Miami. Manager: Ignacio G. Zulueta, who signed the April 18, 2026 annual report as "MANAGER." Registered agent Annette Iraola, same address.
+- **Red Apple Development, LLC** (document L07000043103, filed April 23, 2007, active). Principal address 800 Corporate Drive, Suite 124, Fort Lauderdale. Authorized person: Scott Woodrey, who signed the April 29, 2026 annual report as "PRESIDENT." Registered agent: Tripp Scott, P.A., attention Edward J. Pozzuoli.
+- RJ's name search also lists 17 "School Development" LLCs, including School Development HG II LLC and School Development Torrey Pines LLC, both of them landlords to Mater schools (section 3a). We have the detail page only for HC Finance.
+
+**What is confirmed, and what is not**
+
+| Link | Status | Evidence |
+|---|---|---|
+| Ignacio G. Zulueta manages School Development HC Finance LLC | Confirmed | 2026 annual report, signed by him as manager |
+| Ignacio Zulueta works in charter school management | Self-reported, once | One Division of Elections contribution (to Vicki Lopez, Dec. 20, 2023) lists his occupation as "CHARTER SCHOOL MGMT" at 6457 Sunset Drive. His other 20-odd contributions list "ATTORNEY" |
+| Ignacio Zulueta is an owner or officer of Academica | Not confirmed | No record we have names him at Academica. Fernando Zulueta lists himself as "CEO - ACADEMICA" (Division of Elections) and is treasurer of the Florida Consortium of Public Charter Schools (its 990 for the year ended June 30, 2026). A shared surname is not evidence of a family or business tie |
+| School Development HC Finance shares Academica's address | Partly | Its campaign contributions list 6340 Sunset Drive, the address Academica Management LLC and Fernando Zulueta use. Its corporate filings list 6457 Sunset Drive, Ignacio Zulueta's address. Neighboring addresses, not the same one |
+| "School Development" landlords are Academica affiliates | Confirmed for two named LLCs | The Mater Academy Charter High School and Doral Academy Charter High School audits call School Development HG II LLC and School Development LLC "affiliates" of Academica (section 3a). Not stated for School Development HC Finance, which gave the campaign money |
+| Scott Woodrey is president of Red Apple Development | Confirmed | 2026 annual report, signed as president |
+| Scott Woodrey is an officer of Charter Schools USA | Not confirmed | No record we have names him at CSUSA |
+| Red Apple is tied to Charter Schools USA | Circumstantial | Same building (800 Corporate Drive); Red Apple's registered agent, Tripp Scott P.A., is also one of CSUSA's registered lobbying firms (section 4b); Red Apple leases buildings to CSUSA-managed schools (section 3b). Two CSUSA school audits read (Poinciana, Plantation) do not call Red Apple related or affiliated |
+
+**Second lookup (RJ, sunbiz.org, 24 Dec 2026): the management companies**
+
+- **Academica Dade LLC** (L05000029409, filed March 22, 2005, active), 6340 Sunset Dr., Miami. Manager: Academica Management LLC. Registered agent Collette Papa, Esq., 6340 Sunset Drive.
+- **Academica Management LLC** (L05000030709, filed March 29, 2005, active), 6340 Sunset Drive. Manager: Academica Corporation, same address. Same registered agent.
+- **Charter Schools USA, Inc.** (F99000004646), a Delaware corporation registered in Florida since Sept. 9, 1999, 800 Corporate Drive, Suite 700, Fort Lauderdale. Officer/director: Jonathan K. Hage, title "DP." Registered agent: Tripp Scott, P.A., attention Edward J. Pozzuoli, Esq.
+
+**What the corporate records now establish, and what they don't**
+
+| Link | Status | Evidence |
+|---|---|---|
+| Academica Dade LLC is controlled by Academica Management LLC, which is controlled by Academica Corporation | Confirmed | Sunbiz manager listings |
+| A named person controls Academica | Not established | The chain ends at Academica Corporation. Its officers are not in what we have. Fernando Zulueta calls himself "CEO - ACADEMICA" in Division of Elections records only |
+| School Development HC Finance LLC is part of Academica | Not established | Different manager (Ignacio G. Zulueta, a person, not an Academica entity), different registered agent (Annette Iraola, not Collette Papa) and a different street address (6457 Sunset Drive, not 6340). Its campaign reports, however, give 6340 Sunset Drive, Academica's address |
+| Jonathan K. Hage is an officer or director of Charter Schools USA | Confirmed | Sunbiz officer listing |
+| Red Apple Development is part of Charter Schools USA | Not established, but closer | Same registered agent and the same attorney (Tripp Scott, P.A., Edward J. Pozzuoli). Same building (Suite 124 vs. Suite 700). Red Apple leases buildings to CSUSA-managed schools. But its listed officer is Scott Woodrey, not Mr. Hage or CSUSA, and the two CSUSA school audits read do not call Red Apple related |
+| The "School Development" landlords named in two Academica school audits are Academica affiliates | Confirmed, by those audits | Section 3a. Those audits do not say who owns them |
+
+**Third lookup (RJ, sunbiz.org, 24 Dec 2026): the audit-named landlords and Academica's parent**
+
+- **School Development HG II LLC** (L03000029834, filed Aug. 12, 2003, active) and **School Development LLC** (L01000010360, filed June 26, 2001, active). Both at 6457 Sunset Dr., Miami. Both managed by Annette Iraola, who is also their registered agent. These are the two landlords that the Mater Academy Charter High School and Doral Academy Charter High School audits call "affiliates" of Academica (section 3a).
+- **Academica Corporation** (P99000061720, Florida profit corporation, filed July 6, 1999, active), 6340 Sunset Drive. Officers: Fernando J. Zulueta (title "PD"), Magdalena Fresen ("VT") and Collette D. Papa ("S"). Registered agent Collette Papa. Academica Corporation manages Academica Management LLC, which manages Academica Dade LLC.
+
+**Where it stands**
+
+| Link | Status | Evidence |
+|---|---|---|
+| Fernando J. Zulueta heads Academica | Confirmed | Officer of Academica Corporation, title "PD" (Sunbiz reads this as president and director); matches his "CEO - ACADEMICA" on campaign reports |
+| School Development HC Finance belongs to the same group as the landlords the audits call Academica affiliates | Strongly indicated, not proved | All three LLCs share the address 6457 Sunset Dr. and the same registered agent, Annette Iraola, who also manages the two audit-named affiliates. HC Finance is managed by Ignacio G. Zulueta |
+| School Development HC Finance is itself an Academica affiliate | Not established | No audit or filing says so. The audits' "affiliate" statement covers only the two named landlords |
+| Ignacio G. Zulueta has a role at Academica | Not established | He is not an officer of Academica Corporation and not a manager of any Academica company we have. He gave "charter school mgmt" as his occupation once on a campaign report |
+| Ignacio and Fernando Zulueta are related | Not established | Shared surname and neighboring addresses only. Do not state it |
+| Who owns any of these LLCs | Not established | Florida's filings list managers and agents, not members or owners |
+
+**What this means for the campaign money.** The $1.68 million came from a company that shares an address, a registered agent and a naming pattern with two landlords that Academica's own schools describe in audited statements as Academica affiliates. That is a documented connection. It is not proof of common ownership, and the records name no Academica officer at the landlord companies.
+
+**How to say it in a post.** "School Development HC Finance LLC, which shares an address and registered agent with landlords that Academica-managed schools describe in their audits as Academica affiliates, gave $1.68 million." For Charter Schools USA: "Red Apple Development LLC, which shares a building, a registered agent and an attorney with Charter Schools USA and leases buildings to its schools, gave $392,301." Don't call either company "Academica's" or "CSUSA's" unless a record says so.
+
+**What would settle it.** Ask Academica and Charter Schools USA directly whether they or their owners own the landlord companies. Or find a CSUSA school audit, or an Academica school audit naming HC Finance, that describes the relationship. Members of a Florida LLC are not public on sunbiz. The 2004 amendments of School Development LLC and HG II LLC and Red Apple's 2018 amendment may name members and are worth opening.
+
+### 4d. Still not done
 - What the Florida Federation for Children PAC spent the money on (its expenditure reports).
-- Ownership of School Development HC Finance LLC and Red Apple Development LLC (sunbiz.org).
+- The steps under "What would settle it" in section 4c.
 
 ## 5. Accountability, testing and oversight
 
@@ -241,4 +300,4 @@ s. 1002.421(1)(h): a bachelor's degree, three years of teaching, or "special ski
 2. Public-records request to the Department of Education: scholarship payments by private school, 2023-24 to 2025-26; the s. 1002.421(2)(c) annual reports; the outcome of OIG case 2025-0006.
 3. Read Step Up For Students Inc's full 990 (EIN 87-3825479) and Step Up Florida's 2024-25 contractor list.
 4. Sample 20 charter audits across Academica, Charter Schools USA and others for fees, landlords and affiliate language; pull corporate filings for the landlord LLCs.
-5. Confirm who owns School Development HC Finance LLC and Red Apple Development LLC (sunbiz.org), and trace the Florida Federation for Children PAC's spending.
+5. Finish section 4c (ask the companies; open the LLC amendments), and trace the Florida Federation for Children PAC's spending.
