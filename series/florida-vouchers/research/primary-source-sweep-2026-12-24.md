@@ -21,8 +21,9 @@ RJ asked why our strongest money findings (Step Up pay, the share of a Catholic 
 5. **NEW, adds to post 10.** The Optima Foundation's latest return, filed Nov. 16, 2026, says that during 2025 Erika Donalds owned, through her company Onesto LLC, 67.9 percent of OptimaEd and 100 percent of Optima Management Services. In 2022 the nonprofit, which she chairs, sold its school-management business to OptimaEd for $2.19 million, almost all of it lent by the nonprofit itself. $2.19 million was still owed at the end of 2025.
 6. **NEW.** The biggest charter networks' landlords are affiliates of their management company. Two Academica-managed schools' audits say so in those words. The largest Academica-managed nonprofits paid Academica companies 3.6 to 4.3 percent of their revenue in 2024-25.
 7. **NEW, and a research gap.** No state record lists scholarship dollars by private school. A school that receives more than $250,000 must send an accountant's report each year, but it goes to the scholarship nonprofit, not to the state, and nothing requires it to be published. Only a handful of schools disclose their totals on their own tax returns. One that does, Cambridge Christian School in Tampa, received $6.69 million in 2024-25, 39 percent of its tuition and fee revenue.
-8. **NEW.** About four in five private schools with voucher students in grades 3 to 10 have no school-level test results published: 399 of 1,956 schools in the 2023-24 state evaluation of the general scholarship.
-9. **NEW.** The Department of Education's inspector general found "credible evidence" in 2025-26 that three scholarship schools under one owner did not meet attendance rules and managed families' Step Up accounts themselves, against the law and Step Up's handbook.
+8. **NEW.** Companies at the same addresses as two of Florida's largest charter managers gave about $3 million to state campaigns in 2023-2026. School Development HC Finance LLC, at Academica's address, gave $1.68 million. Charter Schools USA and Red Apple Development, at the same Fort Lauderdale building, gave $1.36 million, including $254,917 to the Donalds committee. Charter Schools USA, Academica and Step Up together paid lobbying firms $880,000 to $1.79 million over seven quarters.
+9. **NEW.** About four in five private schools with voucher students in grades 3 to 10 have no school-level test results published: 399 of 1,956 schools in the 2023-24 state evaluation of the general scholarship.
+10. **NEW.** The Department of Education's inspector general found "credible evidence" in 2025-26 that three scholarship schools under one owner did not meet attendance rules and managed families' Step Up accounts themselves, against the law and Step Up's handbook.
 
 ---
 
@@ -70,7 +71,8 @@ RJ asked why our strongest money findings (Step Up pay, the share of a Catholic 
 - **Five highest-paid contractors (Part VII, Section B):** NLP Logix LLC, Jacksonville, software development, $10,947,417. Sutherland Global Services Canada ULC, call center, $3,871,941. Sutherland Global Services Inc, call center, $3,694,369. Praxent LLC, software development, $1,943,034. Aston Carter, temp agency, $1,728,594. 7 contractors were paid more than $100,000.
 - **Other expenses (Part IX):** contract services $31,449,596; software licenses $4,307,960; advertising $2,278,287; legal $502,494; travel $525,285.
 - **Staff:** 226 employees; salaries and benefits $35,682,401; 22 people paid more than $100,000.
-- **Related organizations (Schedule R):** Step Up For Students Inc (EIN 87-3825479, "support for scholarship funding") and Step Up For Students West Virginia Inc (EIN 87-4413159), both at the same Jacksonville address. Step Up Florida shared $25,004,371 worth of paid employees with Step Up For Students Inc (Part V, line 1o, fair market value). The parent's own 990 was not in the mirror; it remains unread.
+- **Related organizations (Schedule R):** Step Up For Students Inc (EIN 87-3825479, "support for scholarship funding") and Step Up For Students West Virginia Inc (EIN 87-4413159), both at the same Jacksonville address. Step Up Florida shared $25,004,371 worth of paid employees with Step Up For Students Inc (Part V, line 1o, fair market value).
+- **The parent organization (NEW, summary only).** Step Up For Students Inc (EIN 87-3825479), IRS ruling date Sept. 1, 2024. Its 990 for the year ended June 30, 2024 (ProPublica's IRS summary data, https://projects.propublica.org/nonprofits/organizations/873825479): revenue $27,431,677, of which $27,413,640 is program service revenue; expenses $25,506,410; officer compensation $3,457,414; other salaries $12,306,305; net assets at year end $30,258. That fits a parent that employs staff and bills Step Up Florida for them (the $25.0 million above). If so, much of the executive pay shown on Step Up Florida's 990 as "from related organizations" runs through this entity. We could not open the full return; ProPublica's download page needs a browser check this environment can't pass.
 - **No Schedule L** (no reported transactions with interested persons). Part VI: no family or business relationships among officers and directors.
 - **Typical?** The lobbying is small against Step Up's size and is disclosed. The vendor spending is mostly technology and call centers, which fits an organization that runs a payment system for about 500,000 students. Nothing here suggests self-dealing. The finding is the scale of outsourced work and that the lobbying is privately funded by Step Up's account.
 
@@ -159,11 +161,49 @@ The nonprofits' 990s show no Schedule L transactions and say each director compl
 
 ## 4. Campaign finance and lobbying
 
-- **IN POST 10:** the DeVos family's $1 million and John Kirtley's $50,000 to Friends of Byron Donalds, and the Florida Education Association's $1.05 million, all from the Division of Elections database. Those are primary.
-- **NEW:** Step Up's federal lobbying figures (section 1d) and AFC's political spending and Kirtley's role (section 1f).
-- **Not done (gap):** Florida's lobbyist compensation reports (floridalobbyist.gov), which show what Step Up, Academica, Charter Schools USA and others paid lobbying firms each quarter, in ranges. And Division of Elections searches for Academica and Charter Schools USA principals and companies. This session's shell could not reach floridalobbyist.gov or dos.elections.myflorida.com, and the page reader could not run the database's long search address.
+Second pass, 24 Dec 2026, after RJ allowed the state sites. Dollars are nominal and as reported. Late or amended filings can change totals.
 
----
+### 4a. State campaign contributions by charter companies and their real-estate arms, 2023-2026 (NEW)
+
+- **Source:** Florida Division of Elections, campaign finance database, contributions by contributor name, Jan. 1, 2023 to Dec. 31, 2026, tab-delimited export, searched Dec. 24, 2026. https://dos.elections.myflorida.com/campaign-finance/contributions/
+- **Totals (our sums of every row returned for the name):**
+
+| Contributor (as reported) | Address on the reports | Total 2023-2026 | Largest recipients |
+|---|---|---|---|
+| School Development HC Finance LLC | 6340 Sunset Drive, Miami | $1,681,950 (195 contributions) | Republican Party of Florida $450,000; Florida Republican Senatorial Campaign Committee $315,000; Making Options Matter PAC $220,200 |
+| Charter Schools USA Inc | 800 Corporate Drive, Suite 700, Fort Lauderdale | $967,218 (92) | Florida Federation for Children PAC $328,301; Friends of Byron Donalds PAC $104,917; Foundation for Florida's Future PAC $100,000 |
+| Red Apple Development LLC and Red Apple Private Schools Inc | 800 Corporate Drive, Suites 124 and 700, Fort Lauderdale | $392,301 (30) | Friends of Byron Donalds PAC $150,000; Florida Federation for Children PAC $103,301 |
+| Academica Management LLC | 6340 Sunset Drive, Miami | $5,000 (1) | People for Accountable Government PAC |
+| John Kirtley (Step Up's chairman; all name variants) | Tampa | $1,001,500 (90) | Florida Federation for Children PAC $560,000; Venture PAC $93,000 |
+
+- By year, School Development HC Finance gave $198,000 (2023), $455,500 (2024), $378,250 (2025) and $650,200 (2026). Charter Schools USA gave $22,500, $325,000, $119,000 and $500,718. Red Apple gave $7,500, $38,500, $80,500 and $265,801.
+- **To the Donalds committee in 2026:** Charter Schools USA $104,917 (including $100,000 on Sept. 22), Red Apple Development $100,000 and Red Apple Private Schools $50,000 (both Sept. 22), and Jonathan Hage, listed as "education executive" at 800 Corporate Drive, two entries of $25,000 on March 4. Total $304,917 if both Hage entries are separate gifts. They may be a duplicate or an amendment; check the committee's report before using the total. For comparison, post 10 reports the DeVos family's $1 million and Mr. Kirtley's $50,000 to the same committee.
+- **Who these companies are.** The contribution records alone do not establish ownership. What they do show: School Development HC Finance LLC reports the same street address, 6340 Sunset Drive, as Academica Management LLC and as Fernando Zulueta, who lists himself as "CEO - ACADEMICA." The two Academica school audits in section 3a call their landlords, named School Development LLC and School Development HG II LLC, "affiliates" of Academica. Red Apple Development is the landlord in the Charter Schools USA school audit in section 3b and reports the same building as Charter Schools USA. Confirm ownership in Florida Division of Corporations filings (sunbiz.org) before saying the companies are affiliates. That site is not reachable from this environment.
+- **Individuals.** Academica's principals gave small amounts personally: Ignacio Zulueta about $27,000 and Fernando Zulueta $2,500 in $1,000 to $5,000 checks, mostly to Republican legislative candidates. The company money went through School Development HC Finance.
+- **Typical?** Within the school-choice world these are large givers, comparable to the teachers union's $1.05 million to candidates and other committees in 2025-26 (post 10). The landlord companies gave far more than the management companies themselves.
+
+### 4b. Lobbying fees paid by school-choice organizations, January 2025 to September 2026 (NEW)
+
+- **Source:** Florida Lobbyist Registration Office, delimited compensation report data, legislative and executive branches, eight quarterly files 2025 Q1 to 2026 Q3 (2026 Q4 not yet filed). https://www.floridalobbyist.gov/CompensationReportSearch/DownloadCompReport
+- Florida requires each lobbying firm to report what each client paid it each quarter, in ranges ($1-$9,999, $10,000-$19,999 and so on). Our totals add the bottom and the top of each range over seven quarters, so each total is a range.
+
+| Principal (client) | Firms | Paid to lobbying firms, 7 quarters |
+|---|---|---|
+| Charter Schools USA | Tripp Scott, Corcoran Partners, Jones Walker, TSE Consulting | $400,000 to $820,000 |
+| Florida Charter School Alliance | Cardinal Consulting South East, Mountain Moving Strategies | $420,000 to $580,000 |
+| Step Up For Students | Jones Walker, Johnson & Blanton | $210,000 to $490,000 |
+| Academica | ADF Consulting, Ramba Consulting Group | $270,000 to $480,000 |
+| Florida Education Association (teachers union) | Converge Government Affairs | $200,000 to $340,000 |
+| AAA Scholarship Foundation | The Mayernick Group | $60,000 to $190,000 |
+| Florida Coalition of Scholarship Schools | RSA Consulting Group | $10 to $100,000 |
+
+- **Step Up lobbies the agency that oversees it.** Each quarter Step Up paid Jones Walker $20,000 to $29,999 to lobby the executive branch, which includes the Department of Education, and $10,000 to $19,999 to lobby the Legislature. Not improper: the department oversees the program and writes its rules. Worth a line if a post discusses oversight.
+- The union reports only its outside firm here. Its staff lobbyists, like Step Up's own staff, are not in these files. Federal 990 lobbying figures (section 1d) include in-house staff for Step Up.
+- "Step Up Suncoast," which also appears in the files, is an unrelated Sarasota-area anti-poverty group.
+
+### 4c. Still not done
+- What the Florida Federation for Children PAC spent the money on (its expenditure reports).
+- Ownership of School Development HC Finance LLC and Red Apple Development LLC (sunbiz.org).
 
 ## 5. Accountability, testing and oversight
 
@@ -199,6 +239,6 @@ s. 1002.421(1)(h): a bachelor's degree, three years of teaching, or "special ski
 
 1. Fix post 10's 5.5 percent and 87 percent framing (section 1a), and consider adding the Optima Foundation disclosure (3c). Discuss with RJ first, per the process.
 2. Public-records request to the Department of Education: scholarship payments by private school, 2023-24 to 2025-26; the s. 1002.421(2)(c) annual reports; the outcome of OIG case 2025-0006.
-3. Read Step Up For Students Inc's own 990 (EIN 87-3825479) and Step Up Florida's 2024-25 contractor list when the IRS data are posted.
+3. Read Step Up For Students Inc's full 990 (EIN 87-3825479) and Step Up Florida's 2024-25 contractor list.
 4. Sample 20 charter audits across Academica, Charter Schools USA and others for fees, landlords and affiliate language; pull corporate filings for the landlord LLCs.
-5. Florida lobbyist compensation reports and Division of Elections searches for management companies and their principals.
+5. Confirm who owns School Development HC Finance LLC and Red Apple Development LLC (sunbiz.org), and trace the Florida Federation for Children PAC's spending.
